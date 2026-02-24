@@ -1,0 +1,494 @@
+====================================================================================================
+WORKBOOK: /Users/davidchambers/ClaudeCode/SUNY-PIA/Teams Calling SUNY FMCC BUDGETARY WORKSHEET_v28_02132026.xlsx
+====================================================================================================
+
+Total sheets: 4
+Sheet names: ['TeamsCalling', 'TeamsHandsets', 'MTR', 'PIA Generator']
+
+####################################################################################################
+SHEET 1: "TeamsCalling"
+####################################################################################################
+
+  Dimensions (used range): A1:J58
+  Min row: 1, Max row: 58
+  Min col: 1, Max col: 10
+  Sheet state: visible
+
+  Merged cell ranges (0):
+    (none)
+
+  Column dimensions:
+    Column A: width=108.0, hidden=False
+    Column B: width=17.81640625, hidden=False
+    Column C: width=18.7265625, hidden=False
+    Column D: width=13.453125, hidden=False
+    Column E: width=15.54296875, hidden=False
+    Column F: width=28.453125, hidden=False
+    Column I: width=11.54296875, hidden=False
+    Column J: width=12.26953125, hidden=False
+
+  Row dimensions (non-default):
+    Row 1: height=15.0, hidden=False
+    Row 2: height=29.5, hidden=False
+    Row 3: height=15.0, hidden=False
+    Row 4: height=15.0, hidden=False
+    Row 6: height=15.0, hidden=False
+    Row 10: height=15.0, hidden=False
+    Row 11: height=15.0, hidden=False
+    Row 12: height=15.0, hidden=False
+    Row 13: height=58.5, hidden=False
+    Row 16: height=16.5, hidden=False
+    Row 17: height=15.0, hidden=False
+    Row 18: height=15.0, hidden=False
+    Row 19: height=73.0, hidden=False
+    Row 22: height=16.0, hidden=False
+    Row 24: height=15.0, hidden=False
+    Row 25: height=15.0, hidden=False
+    Row 26: height=15.0, hidden=False
+    Row 27: height=44.0, hidden=False
+    Row 30: height=15.0, hidden=False
+    Row 31: height=15.0, hidden=False
+    Row 32: height=15.0, hidden=False
+    Row 33: height=15.0, hidden=False
+    Row 35: height=15.0, hidden=False
+    Row 37: height=15.0, hidden=False
+    Row 38: height=15.0, hidden=False
+    Row 39: height=29.5, hidden=False
+    Row 41: height=15.0, hidden=False
+    Row 43: height=15.0, hidden=False
+    Row 44: height=15.0, hidden=False
+    Row 45: height=58.5, hidden=False
+    Row 50: height=15.0, hidden=False
+    Row 52: height=15.0, hidden=False
+    Row 53: height=15.0, hidden=False
+    Row 54: height=15.0, hidden=False
+    Row 56: height=15.0, hidden=False
+    Row 57: height=15.0, hidden=False
+    Row 58: height=29.5, hidden=False
+
+  Data validations (2):
+    Ranges: B8, Type: list, Formula1: "--,Yes, No", Formula2: None
+    Ranges: B40 B49, Type: None, Formula1: None, Formula2: None
+
+  --- ALL NON-EMPTY CELLS ---
+  A1: VALUE='SUNY Campus Budgetary Worksheet' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A2: VALUE='This worksheet helps Campus/University IT Departments calculate inital budgetary costs of moving to the Microsoft Teams phone system. It is not meant to be exhaustive, and all prices should be considered budgetary only. ' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  E2: FORMULA="=IF(B8="Yes",SUM(B15,B23,B41,B50)+(1293.58)*2+(B54*3019)+(B58*3019),SUM(B15,B23,B41,B50)+(B54*3019)+(B58*3019))" COMPUTED=32587.329999999998 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  F2: VALUE='Total Non-Recurring Costs' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>]
+  E3: FORMULA="=B16+B24+B30+B35+(B54*344.96)" COMPUTED=1478.88 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  F3: VALUE='Total Monthly Recurring Costs' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>]
+  A4: VALUE='General' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A5: VALUE='Below are basic questions that will be explored in further discussions.' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A7: VALUE='Current PBX or UC System (Examples: CUCM, Avaya, Mitel, Ring Central, etc)' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  A8: VALUE='Will  your current PBX be co-existing with the AudioCodes Live service for any length of time? (Yes/No)' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B8: VALUE='Yes' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  A9: VALUE='How many total users across all Voice Systems' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B9: VALUE=351 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  A10: VALUE='How many of these users will move to Teams' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B10: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  A12: VALUE='Number of Users' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A13: VALUE='The total number of users/DIDs that are in scope are the total number of users provided with the capabitlity of making calls to the Public Switched Telephone Network (PSTN). A3 + Phone or A5 licensing required from Microsoft is not included in these costs. Associated with the numbers of users is a non-recurring setup fee. Estimated Per User Per Month fee = $2.91 ($2.66 AudioCodes fee, $0.25 ITEC Data Center Hosting Fee)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  A14: VALUE='Number of Users' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B14: VALUE=343 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  E14: VALUE=2.6593 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  F14: VALUE='AudioCodes Fee' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  H14: FORMULA="=B14" COMPUTED=343 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  I14: FORMULA="=H14*E16" COMPUTED=997.8899 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  J14: FORMULA="=I14*12" COMPUTED=11974.6788 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A15: VALUE='Non-Recurring Setup Fee' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B15: FORMULA="=IF(B14="", "", IF(B14<=500, 3019*2, IF(B14<=2000, 4311.94*2, IF(B14<=10000, 8623.9*2, 12935.8*2))))" COMPUTED=6038 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  E15: VALUE=0.25 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  F15: VALUE='ITEC Hosting Fee' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A16: VALUE='Total Monthly User Costs' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B16: FORMULA="=B14*2.91" COMPUTED=998.13 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  E16: FORMULA="=SUM(E14:E15)" COMPUTED=2.9093 TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A18: VALUE='Analog' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A19: VALUE='The ability to connect elevator lines, paging systems, emergency phones and other analog line types must be accounted for in a Teams environment. The cost of analog is driven by 2 factors: the overall number of lines that need to be accounted for and the number of locations that require a device where those lines are terminated. Example: There are 4 buildings where phone lines are terminated. Each building would require at least one physical device. Estimated Per Port Per Month fee = $2.91 ($2.66 AudioCodes fee, $0.25 ITEC Data Center Hosting Fee)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  A20: VALUE='Number of analog lines' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B20: VALUE=15 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  E20: VALUE=2.6586 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  F20: VALUE='AudioCodes Fee' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  H20: FORMULA="=B20" COMPUTED=15 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  I20: FORMULA="=H20*E22" COMPUTED=43.629 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  J20: FORMULA="=I20*12" COMPUTED=523.548 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A21: VALUE='Number of wiring locations with fewer than 72 ports' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B21: VALUE=3 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  E21: VALUE=0.25 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  F21: VALUE='ITEC Hosting Fee' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A22: VALUE='Number of wiring locations greater than 72 ports' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  E22: FORMULA="=SUM(E20:E21)" COMPUTED=2.9086 TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A23: VALUE='Non-Recurring Setup Fees' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B23: FORMULA="=((B21*862.39)+(B22*2285.33))" COMPUTED=2587.17 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A24: VALUE='Total Monthly Analog Costs' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B24: FORMULA="=B20*2.91" COMPUTED=43.650000000000006 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A26: VALUE='SIP Services' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A27: VALUE="SIP services are provided by Spectrotel.  Spectrotel will be providing the SIP service using Intelepeer's SIP voice network.  Local, Long Distance, active DIDs, service support are included in these costs. The monthly fee for parked DIDs and associated porting fees are not included in these budgetary numbers." TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  A28: VALUE='Users & Analog Lines' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B28: FORMULA="=B14+B20" COMPUTED=358 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  A29: VALUE='Toll Free Numbers' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B29: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  A30: VALUE='Total Monthly SIP Service Costs' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B30: FORMULA="=(ROUNDUP(SUM(B28)/10,0)*10+SUM(B29*2))*1.11" COMPUTED=399.6 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A32: VALUE='Reserved DIDs' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A33: VALUE='Phone numbers that are ported to SpectroTel but not assigned to an active user.' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  A34: VALUE='Reserved DIDs' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B34: VALUE=150 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  A35: VALUE='Total Monthly Reserved DIDs Charge' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B35: FORMULA="=B34*0.25" COMPUTED=37.5 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A38: VALUE='Additional AudioCodes Professional Services' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A39: VALUE='AudioCodes consulting services for assistance in Network Design, Proof of Concept/Trial Management support, Project Planning, Migration Planning as well as Pro Service for building of Teams Call Queues, Teams Voice Tenant Audits, etc. ' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  A40: VALUE='Resident Engineer Hours' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B40: VALUE=40 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>, numFmt="#,##0_);(#,##0)"]
+  A41: VALUE='Resident Engineer Cost' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B41: FORMULA="=B40*285" COMPUTED=11400 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A44: VALUE='E911 Consulting Services' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A45: VALUE='E911 Consulting services for assistance configuring one Notification Emergency Calling Policy per building. Each campus will be responsible for providing AudioCodes with accurate Location/User Data and maintaining E911 & Location Information Services Database after initial setup of services. Each campus will also need to sign off on Test plan upon completion of configuration of each Emergency Calling Policy' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  A46: VALUE='Small Site Emergency Services Bundle - Up to 2 Site Emergency Response Locations in 1 building' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=True]]
+  A47: VALUE='Medium Site Emergency Services Bundle - Up to 5 Site Emergency Response Locations in 1 building' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=True]]
+  A48: VALUE='Large Site Emergency Services Bundle - Up to 10 Site Emergency Response Locations in up to 2 buildings' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=True]]
+  A49: VALUE='Extra Large Site Emergency Services Bundle - Up to 25 Site Emergency Response Locations in up to 5 buildings' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B49: VALUE=1 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>, numFmt="#,##0_);(#,##0)"]
+  A50: VALUE='E911 Consulting Service Cost' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B50: FORMULA="=B46*1425+B47*2850+B48*5700+B49*9975" COMPUTED=9975 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A53: VALUE='Branch Survivability' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A54: VALUE='Number of Survivable Branch Appliances needed' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  A57: VALUE='On Premise SBC' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A58: VALUE='Number of local physical SBCs required for PRI termination, gateway functionality to connect non SIP-enabled PBX to Microsoft Teams' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+
+  Total non-empty cells: 83
+
+####################################################################################################
+SHEET 2: "TeamsHandsets"
+####################################################################################################
+
+  Dimensions (used range): A1:B13
+  Min row: 1, Max row: 13
+  Min col: 1, Max col: 2
+  Sheet state: visible
+
+  Merged cell ranges (0):
+    (none)
+
+  Column dimensions:
+    Column A: width=108.0, hidden=False
+    Column B: width=12.1796875, hidden=False
+    Column E: width=15.54296875, hidden=False
+    Column F: width=28.453125, hidden=False
+    Column I: width=11.54296875, hidden=False
+    Column J: width=12.26953125, hidden=False
+
+  Row dimensions (non-default):
+    Row 1: height=15.0, hidden=False
+    Row 10: height=15.0, hidden=False
+    Row 13: height=15.0, hidden=False
+
+  Data validations: (none)
+
+  --- ALL NON-EMPTY CELLS ---
+  A1: VALUE='Teams Handsets' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  B1: VALUE='Qty. ' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A2: VALUE='Teams C455HD IP-Phone PoE GbE black with integrated BT and Dual Band Wi-Fi (PoE) (Teams Native)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B2: VALUE=325 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A3: VALUE="Expansion Unit with 5'' Color Touch LCD For Teams C455HD" TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B3: VALUE=10 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A4: VALUE='Teams C430HD IP-Phone PoE GbE with an external power supply black (Teams Native)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B4: VALUE=25 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A5: VALUE='Teams C436HD IP-Phone PoE GbE black' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B5: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A6: VALUE='Teams C470HD Total Touch IP-Phone PoE GbE with integrated BT and Dual Band Wi-Fi' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B6: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A7: VALUE='405HD IP-Phone PoE GbE with an external power supply black (Generic SIP)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B7: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A8: VALUE='425HD IP-Phone PoE GbE black  with an external power supply black (Generic SIP)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B8: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A9: VALUE='External Power Supply for IP405HDEPSG and IP425HDEPSG (Pack of 10 Power Supplies)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B9: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A10: VALUE='External Power Supply for C430, C436, C455 and C470 (Pack of 10 Power Supplies)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B10: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A11: VALUE='Total Phones Needed' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B11: FORMULA="=SUM(B2:B10)" COMPUTED=360 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  A12: VALUE='Total Expansion Units Needed' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B12: FORMULA="=B3" COMPUTED=10 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=Values must be of type <class 'str'>]
+  A13: VALUE='Total Phone cost' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B13: FORMULA="=(B2*321.32)+(B3*167.96)+(B4*197.18)+(B5*268.25)+(B6*250.26)+(B7*105.33)+(B8*163.13)+(B9*80.01)+(B10*108.98)" COMPUTED=111038.1 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+
+  Total non-empty cells: 26
+
+####################################################################################################
+SHEET 3: "MTR"
+####################################################################################################
+
+  Dimensions (used range): A1:B15
+  Min row: 1, Max row: 15
+  Min col: 1, Max col: 2
+  Sheet state: visible
+
+  Merged cell ranges (0):
+    (none)
+
+  Column dimensions:
+    Column A: width=115.453125, hidden=False
+    Column B: width=12.1796875, hidden=False
+    Column E: width=15.54296875, hidden=False
+    Column F: width=28.453125, hidden=False
+    Column I: width=11.54296875, hidden=False
+    Column J: width=12.26953125, hidden=False
+
+  Row dimensions (non-default):
+    Row 1: height=15.0, hidden=False
+    Row 4: height=14.5, hidden=False
+    Row 5: height=14.5, hidden=False
+    Row 6: height=14.5, hidden=False
+    Row 7: height=14.5, hidden=False
+    Row 9: height=17.25, hidden=False
+    Row 10: height=17.25, hidden=False
+    Row 11: height=17.25, hidden=False
+    Row 12: height=17.25, hidden=False
+    Row 13: height=17.25, hidden=False
+    Row 14: height=17.25, hidden=False
+    Row 15: height=15.0, hidden=False
+
+  Data validations: (none)
+
+  --- ALL NON-EMPTY CELLS ---
+  A1: VALUE='Microsoft Teams Rooms (MTR)' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  B1: VALUE='Qty. ' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A2: VALUE='RX15 meeting space USB Speaker accessory ' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B2: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A3: VALUE='RX-PANEL Touch Scheduler for Microsoft Teams Rooms' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B3: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A4: VALUE='RXV200 Microsoft Teams room compute Bundle 20, including RX-PAD room controller, RXVCAM50-M camera and RX15 Audio Peripheral' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B4: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A5: VALUE='RXV200 Microsoft Teams room compute Bundle 40, including RX-PAD room controller, RXVCAM50-M camera and RX40 Audio Peripheral' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B5: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A6: VALUE='RXV200 Microsoft Teams room compute Bundle 70, including RX-PAD room controller,\xa0RXVCAM70 Camera and RX40 Audio Peripheral' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B6: VALUE=1 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A7: VALUE='RXV200 Microsoft Teams room compute Bundle 360, including RX-PAD room controller,\xa0RXVCAM360 as Camera and Audio Peripheral' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B7: VALUE=6 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A8: VALUE='Teams RXV81 Video Collaboration Bar (MTRfA) including remote control unit' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B8: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A9: VALUE='Teams RXV81 Video Collaboration Bar (MTRfA) Bundle 10 including RX-PAD Room Touch Controller for Microsoft Teams' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B9: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A10: VALUE='Standalone RXVCam10-CC' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B10: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A11: VALUE='Standalone RXVCam70' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B11: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A12: VALUE='Standalone RXVCam50-M' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B12: VALUE=2 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A13: VALUE='Standalone RXVCam360' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B13: VALUE=0 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A14: VALUE='One-Time Remote Professional Services for AudioCodes MTR Setup (10 hours)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=True]]
+  B14: VALUE=1 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  A15: VALUE='Total MTR cost' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=right, v=None, wrap=None]]
+  B15: FORMULA="=(B2*197.73)+(B3*411.24)+(B4*2295.27)+(B5*2916.07)+(B6*4640.51)+(B7*2623.61)+(B8*957.34)+(B9*1306.59)+(B10*259.39)+(B11*1715.12)+(B12*447.54)+(B13*909.32)+(B14*3313.69)" COMPUTED=24590.94 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+
+  Total non-empty cells: 30
+
+####################################################################################################
+SHEET 4: "PIA Generator"
+####################################################################################################
+
+  Dimensions (used range): A1:J41
+  Min row: 1, Max row: 41
+  Min col: 1, Max col: 10
+  Sheet state: visible
+
+  Merged cell ranges (2):
+    B10:E10
+    B11:E11
+
+  Column dimensions:
+    Column A: width=62.0, hidden=False
+    Column B: width=22.26953125, hidden=False
+    Column C: width=18.7265625, hidden=False
+    Column D: width=13.453125, hidden=False
+    Column E: width=14.54296875, hidden=False
+    Column G: width=0.0, hidden=True
+    Column H: width=11.54296875, hidden=True
+    Column I: width=10.81640625, hidden=True
+    Column J: width=11.54296875, hidden=True
+    Column K: width=0.0, hidden=True
+
+  Row dimensions (non-default):
+    Row 1: height=15.0, hidden=False
+    Row 2: height=44.0, hidden=False
+    Row 3: height=15.0, hidden=False
+    Row 7: height=36.5, hidden=False
+    Row 9: height=15.0, hidden=False
+    Row 10: height=15.0, hidden=False
+    Row 11: height=15.0, hidden=False
+    Row 12: height=15.0, hidden=False
+    Row 21: height=15.0, hidden=False
+    Row 22: height=15.0, hidden=False
+    Row 34: height=15.0, hidden=False
+    Row 35: height=15.0, hidden=False
+    Row 36: height=15.0, hidden=False
+
+  Data validations: (none)
+
+  --- ALL NON-EMPTY CELLS ---
+  A1: VALUE='Service Component' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  B1: VALUE='Unit Price (One Time)' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  C1: VALUE='# Months of Service' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  D1: VALUE='User/Port Qty' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  E1: VALUE='One Time Price' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A2: VALUE='Professional Services to integrate the campus Microsoft O365 tenant with the SUNY AudioCodes SBCs, SBAs, configure E911 ERLs, SBAs, and optional Planning & Design hours.' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  C2: VALUE='N/A' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  D2: VALUE='N/A' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  E2: FORMULA="=(TeamsCalling!E2)+(MTR!B14*3313.69)" COMPUTED=35901.02 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)", align=[h=None, v=None, wrap=True]]
+  A3: VALUE='Service Component' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  B3: VALUE='Unit Price (monthly)' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  C3: VALUE='# Months of Service' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  D3: VALUE='User/Port Qty' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  E3: VALUE='Annual Price' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A4: VALUE='Microsoft Teams/SBC Calling per user' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  B4: VALUE=2.91 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C4: VALUE=12 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  D4: FORMULA="=TeamsCalling!B14" COMPUTED=343 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  E4: FORMULA="=(B4*D4)*C4" COMPUTED=11977.56 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)", align=[h=right, v=None, wrap=True]]
+  H4: FORMULA="=E4/12" COMPUTED=998.13 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A5: VALUE='Analog Ports: Calling per analog line/port (fax, alarm, elevator, etc…)' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  B5: VALUE=2.91 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C5: VALUE=12 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  D5: FORMULA="=TeamsCalling!B20" COMPUTED=15 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  E5: FORMULA="=(B5*D5)*C5" COMPUTED=523.8000000000001 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)", align=[h=right, v=None, wrap=True]]
+  H5: FORMULA="=E5/12" COMPUTED=43.650000000000006 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  I5: FORMULA="=H4+H5" COMPUTED=1041.78 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  J5: FORMULA="=I5*12" COMPUTED=12501.36 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A6: VALUE='Survivable Branch Appliance/month' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  B6: VALUE=345.18 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C6: VALUE=12 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  D6: FORMULA="=TeamsCalling!B54" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  E6: FORMULA="=(B6*D6)*C6" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)", align=[h=right, v=None, wrap=True]]
+  A7: VALUE='SIP voice calling for all Teams/SBC User(s) and Port(s). Includes SIP concurrent callpaths, new or ported DIDs, unlimited calling domestic US.  Note: must be purchased in increments of 10. Includes estimated surcharges/fees/taxes, etc.' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  B7: VALUE=1.11 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.000_);[Red]\("$"#,##0.000\)", align=[h=None, v=None, wrap=True]]
+  C7: VALUE=12 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  D7: FORMULA="=TeamsCalling!B28" COMPUTED=358 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  E7: FORMULA="=(B7*D7)*C7" COMPUTED=4768.56 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)", align=[h=right, v=None, wrap=True]]
+  H7: FORMULA="=E7/12" COMPUTED=397.38000000000005 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  J7: FORMULA="=H7*12" COMPUTED=4768.56 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A8: VALUE='Toll Free Numbers. Includes estimated surcharges/fees/taxes, etc.' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  B8: VALUE=2.225 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.000_);[Red]\("$"#,##0.000\)", align=[h=None, v=None, wrap=True]]
+  C8: VALUE=12 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  D8: FORMULA="=TeamsCalling!B29" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  E8: FORMULA="=(D8*B8)*C8" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  A9: VALUE='Reserved DID Telephone Number– unassigned, parked DID' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  B9: VALUE=0.25 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C9: VALUE=12 TYPE=int FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  D9: FORMULA="=TeamsCalling!B34" COMPUTED=150 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  E9: FORMULA="=(B9*D9)*C9" COMPUTED=450 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  H9: FORMULA="=E9/12" COMPUTED=37.5 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)"]
+  J9: FORMULA="=H9*12" COMPUTED=450 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)"]
+  A10: VALUE='International Calling' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A11: VALUE='Will be added to direct charge monthly invoice with details.' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  B11: VALUE='See rate sheet' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=True]]
+  H11: FORMULA="=SUM(H4:H7)" COMPUTED=1439.16 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A12: VALUE='Teams & IP Handsets' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  B12: VALUE='Unit Price (One Time)' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  C12: VALUE='Qty.' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  E12: VALUE='One Time Price' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  J12: FORMULA="=J7+J9" COMPUTED=5218.56 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)"]
+  A13: VALUE='TEAMS-C455HD-DBW' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B13: VALUE=321.32 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C13: FORMULA="=TeamsHandsets!B2" COMPUTED=325 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E13: FORMULA="=B13*C13" COMPUTED=104429 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A14: VALUE='EXPANSION_UNIT' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B14: VALUE=167.96 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C14: FORMULA="=TeamsHandsets!B3" COMPUTED=10 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E14: FORMULA="=B14*C14" COMPUTED=1679.6000000000001 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A15: VALUE='TEAMS-C430HD' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B15: VALUE=197.18 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C15: FORMULA="=TeamsHandsets!B4" COMPUTED=25 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E15: FORMULA="=B15*C15" COMPUTED=4929.5 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A16: VALUE='TEAMS-C436HD' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B16: VALUE=268.25 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C16: FORMULA="=TeamsHandsets!B5" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E16: FORMULA="=B16*C16" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A17: VALUE='TEAMS-C470HD-DBW' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B17: VALUE=250.26 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C17: FORMULA="=TeamsHandsets!B6" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E17: FORMULA="=B17*C17" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A18: VALUE='IP405HDEPSG' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B18: VALUE=105.33 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C18: FORMULA="=TeamsHandsets!B7" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E18: FORMULA="=B18*C18" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A19: VALUE='IP425HDEPSG' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B19: VALUE=163.13 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C19: FORMULA="=TeamsHandsets!B8" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E19: FORMULA="=B19*C19" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A20: VALUE='IPP-PS-WR-US-L-10' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B20: VALUE=80.01 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C20: FORMULA="=TeamsHandsets!B9" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E20: FORMULA="=B20*C20" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A21: VALUE='IPP-PS-2AWR-US-L-10U' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B21: VALUE=108.98 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C21: FORMULA="=TeamsHandsets!B10" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E21: FORMULA="=B21*C21" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A22: VALUE='Microsoft Teams Room Devices' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  B22: VALUE='Unit Price (One Time)' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  C22: VALUE='Qty.' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  E22: VALUE='One Time Price' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  A23: VALUE='RX-15-B01' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B23: VALUE=197.73 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C23: FORMULA="=MTR!B2" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E23: FORMULA="=B23*C23" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A24: VALUE='TEAMS-RX-PANEL' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B24: VALUE=411.24 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C24: FORMULA="=MTR!B3" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E24: FORMULA="=B24*C24" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A25: VALUE='RXV200-B20' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B25: VALUE=2295.27 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C25: FORMULA="=MTR!B4" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E25: FORMULA="=B25*C25" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A26: VALUE='RXV200-B40' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B26: VALUE=2916.07 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C26: FORMULA="=MTR!B5" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E26: FORMULA="=B26*C26" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A27: VALUE='RXV200-B70' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B27: VALUE=4640.51 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C27: FORMULA="=MTR!B6" COMPUTED=1 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E27: FORMULA="=B27*C27" COMPUTED=4640.51 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A28: VALUE='RXV200-B360' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B28: VALUE=2623.61 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C28: FORMULA="=MTR!B7" COMPUTED=6 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E28: FORMULA="=B28*C28" COMPUTED=15741.66 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A29: VALUE='TEAMS-RXV81' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B29: VALUE=957.34 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C29: FORMULA="=MTR!B8" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E29: FORMULA="=B29*C29" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A30: VALUE='TEAMS-RXV81-B10' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B30: VALUE=1306.59 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C30: FORMULA="=MTR!B9" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E30: FORMULA="=B30*C30" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A31: VALUE='RXVCam10-CC' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B31: VALUE=259.39 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C31: FORMULA="=MTR!B10" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E31: FORMULA="=B31*C31" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A32: VALUE='RXVCam70' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B32: VALUE=1715.12 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C32: FORMULA="=MTR!B11" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E32: FORMULA="=B32*C32" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A33: VALUE='RXVCam50-M' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B33: VALUE=447.54 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C33: FORMULA="=MTR!B12" COMPUTED=2 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E33: FORMULA="=B33*C33" COMPUTED=895.08 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A34: VALUE='RXVCam360' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=left, v=None, wrap=None]]
+  B34: VALUE=909.32 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=None, v=None, wrap=True]]
+  C34: FORMULA="=MTR!B13" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=center, v=None, wrap=None]]
+  E34: FORMULA="=B34*C34" COMPUTED=0 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)", align=[h=right, v=None, wrap=None]]
+  A35: VALUE='Project Totals' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93, align=[h=center, v=None, wrap=None]]
+  B35: VALUE='Amount Funded' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93]
+  E35: VALUE='Annual Costs' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, fillColor=FF004C93]
+  A36: VALUE='Total' TYPE=str FMT=[bold, size=11.0, fontColor=Values must be of type <class 'str'>, align=[h=None, v=None, wrap=True]]
+  B36: FORMULA="=SUM(E2:E34)" COMPUTED=185936.29 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)", align=[h=None, v=None, wrap=True]]
+  E36: FORMULA="=SUM(E4:E9)" COMPUTED=17719.92 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt="_("$"* #,##0.00_);_("$"* \(#,##0.00\);_("$"* "-"??_);_(@_)", align=[h=None, v=None, wrap=True]]
+  G39: VALUE='PRIs' TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>]
+  H39: VALUE=4928.99 TYPE=float FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)"]
+  I39: FORMULA="=H39*12" COMPUTED=59147.88 TYPE=str FMT=[size=11.0, fontColor=Values must be of type <class 'str'>, numFmt=""$"#,##0.00_);[Red]\("$"#,##0.00\)"]
+
+  Total non-empty cells: 158
+
+====================================================================================================
+DEFINED NAMES / NAMED RANGES
+====================================================================================================
+  (none)

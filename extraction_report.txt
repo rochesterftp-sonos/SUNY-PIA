@@ -1,0 +1,2485 @@
+================================================================================
+DOCUMENT EXTRACTION REPORT
+================================================================================
+
+================================================================================
+SECTION PROPERTIES
+================================================================================
+
+--- Section 0 ---
+  Page Width:        8.5 inches (7772400 EMU)
+  Page Height:       11.0 inches (10058400 EMU)
+  Left Margin:       0.3889 inches (355600 EMU)
+  Right Margin:      0.1667 inches (152400 EMU)
+  Top Margin:        0.4861 inches (444500 EMU)
+  Bottom Margin:     0.1944 inches (177800 EMU)
+  Gutter:            0.0 inches (0 EMU)
+  Header Distance:   0.5 inches (457200 EMU)
+  Footer Distance:   0.5 inches (457200 EMU)
+  Orientation:       PORTRAIT (0)
+  Start Type:        NEW_PAGE (2)
+  Different First Page Header/Footer: False
+
+================================================================================
+HEADERS AND FOOTERS
+================================================================================
+
+--- Section 0 ---
+  Header is linked to previous: False
+  Header paragraphs:
+    [0] Style='Header' | Alignment=None | Text='SUNY Shared Calling Services Platform - PIA'
+         Run: text='SUNY Shared Calling Services Platform - PIA' bold=None italic=None underline=None font_name=None font_size=None
+    [1] Style='Header' | Alignment=None | Text=''
+  Footer is linked to previous: False
+  Footer paragraphs:
+    [0] Style='Footer' | Alignment=None | Text=''
+
+================================================================================
+BODY PARAGRAPHS
+================================================================================
+
+--- Paragraph [0] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      '	'
+  Indent: left=220 right=None firstLine=None hanging=None
+  Run[0]: text=''
+    bold=None italic=None underline=None
+    font_name=Times New Roman font_size=127000 color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='	'
+    bold=None italic=None underline=None
+    font_name=Times New Roman font_size=127000 color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=''
+    bold=None italic=None underline=None
+    font_name=Times New Roman font_size=127000 color=None
+    highlight=None strike=None subscript=None superscript=None
+  [IMAGE in paragraph] width=1.7428in height=0.875in
+  [IMAGE in paragraph] width=3.3958in height=1.0833in
+
+--- Paragraph [1] ---
+  Style:     'Body Text'
+  Alignment: None
+  Text:      ''
+  Spacing: before=11 after=None line=None lineRule=None
+
+--- Paragraph [2] ---
+  Style:     'Body Text'
+  Alignment: None
+  Text:      'Participating Institution (PI):	SUNY FMCC'
+  Indent: left=167 right=None firstLine=None hanging=None
+  Spacing: before=178 after=0 line=None lineRule=None
+  Run[0]: text='Participating Institution (PI):'
+    bold=False italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='	'
+    bold=False italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='SUNY '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text='FMCC'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [3] ---
+  Style:     'Heading 1'
+  Alignment: None
+  Text:      'Program Description: SUNY Shared Calling Services Platform'
+  Run[0]: text='Program'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='Description:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[4]: text='SUNY'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[5]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[6]: text='Shared '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[7]: text='Calling'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[8]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[9]: text='Services '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[10]: text='Platform'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [4] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The SUNY Shared Calling Services Platform enables SUNY institutions to implement Microsoft Teams Phone as their primary enterprise voice service using a shared, system-wide architecture.'
+  Run[0]: text='The SUNY Shared Calling Services Platform enables SUNY institutions to implement Microsoft Teams Phone as their primary enterprise voice service using '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='a shared'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=', system-wide architecture.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [5] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The platform leverages centrally hosted AudioCodes Session Border Controllers (SBCs), managed on behalf of SUNY, and shared SIP services provided by Spectrotel to enable inbound and outbound calling to the Public Switched Telephone Network (PSTN).'
+  Run[0]: text='The platform leverages centrally hosted AudioCodes Session Border Controllers (SBCs), managed on behalf of SUNY, and shared SIP services provided by Spectrotel to enable inbound and outbound calling to the Public Switched Telephone Network (PSTN).'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [6] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'This shared services model allows participating institutions to reduce cost, simplify vendor management, improve resiliency, and accelerate adoption of Microsoft Teams Phone while maintaining campus-level control over users, devices, and dialing plans.'
+  Run[0]: text='This shared services model allows participating institutions to reduce '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='cost'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=', simplify vendor management, improve resiliency, and accelerate adoption of Microsoft Teams Phone while maintaining campus-level control over users, devices, and dialing plans.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [7] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=10 after=1 line=None lineRule=None
+
+--- Paragraph [8] ---
+  Style:     'Heading 2'
+  Alignment: None
+  Text:      'Responsibilities: '
+  Run[0]: text='Responsibilities:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [9] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The responsibilities below reflect the actual service model defined in the AudioCodes Live for Teams SOW, adjusted for the broader SUNY Shared Calling Services Platform.'
+  Run[0]: text='The responsibilities below reflect the actual service model defined in the AudioCodes Live for '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='Teams'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=' SOW, adjusted for the broader SUNY Shared Calling Services Platform.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [10] ---
+  Style:     'List Paragraph'
+  Alignment: None
+  Text:      ''
+  Spacing: before=174 after=None line=None lineRule=None
+
+--- Paragraph [11] ---
+  Style:     'Heading 3'
+  Alignment: None
+  Text:      'AudioCodes Responsibilities'
+  Run[0]: text='AudioCodes Responsibilities'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [12] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'AudioCodes will provide:'
+  Run[0]: text='AudioCodes will provide:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [13] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Managed, redundant Session Border Controllers (SBCs) hosted within SUNY-approved data centers.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Managed, redundant Session Border Controllers (SBCs) hosted within SUNY-approved data centers.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [14] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Professional services to integrate the Participating Institution’s Microsoft 365 tenant with the SUNY AudioCodes SBC environment.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Professional services to integrate the Participating Institution’s Microsoft 365 '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='tenant'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=' with the SUNY AudioCodes SBC environment.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [15] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Configuration of Teams Phone Direct Routing, call routing, survivability services, and SBC-related policies.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Configuration of Teams Phone Direct Routing, call routing, survivability services, and SBC-related policies.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [16] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'E911 configuration support, including Emergency Response Locations (ERLs).'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='E911 configuration support, including Emergency Response Locations (ERLs).'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [17] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Ongoing managed services and operational support as defined in the applicable AudioCodes Statement of Work (SOW).Operational Services'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Ongoing managed services and operational support as defined in the applicable AudioCodes Statement of Work (SOW'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=').'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='Operational'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text=' Services'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [18] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      '24x7x365 NOC monitoring and automated ticketing for the SBC environment.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='24x7x365 NOC monitoring and automated ticketing for the SBC environment.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [19] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Tier 2–4 troubleshooting, logs capture, routing adjustments, and remediation.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Tier 2–4 troubleshooting, logs capture, routing adjustments, and remediation.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [20] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Backup & restoration, proactive monitoring, software upgrades, and configuration change management (CCM).'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Backup & restoration, proactive monitoring, software upgrades, and configuration change management (CCM).'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [21] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Self-service reporting tools for call analytics and service health.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Self-service reporting tools for call analytics and service health.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [22] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Joint ticketing and SIP-layer issue coordination with Spectrotel.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Joint ticketing and SIP-layer issue coordination with Spectrotel.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [23] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Maintenance of HA SBC infrastructure hosted at SUNY ITEC.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Maintenance of HA SBC infrastructure hosted at SUNY ITEC.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [24] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Indent: left=720 right=None firstLine=None hanging=None
+  Spacing: before=None after=0 line=None lineRule=None
+
+--- Paragraph [25] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Operational Responsibilities'
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Operational Responsibilities'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [26] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Ensure local IT participation in implementation, testing, and cutover events'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Ensure local IT participation in implementation, testing, and cutover events'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [27] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=0 line=None lineRule=None
+
+--- Paragraph [28] ---
+  Style:     'Heading 3'
+  Alignment: None
+  Text:      'Spectrotel Responsibilities'
+  Run[0]: text='Spectrotel Responsibilities'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [29] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Spectrotel will provide:'
+  Run[0]: text='Spectrotel will provide:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [30] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'SIP trunking services connecting the SUNY AudioCodes SBC environment to the PSTN.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='SIP '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='trunking'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=' services connecting the SUNY AudioCodes SBC environment to the PSTN.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [31] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Direct Inward Dialing (DID) numbers for assigned users and services.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Direct Inward Dialing (DID) numbers for assigned users and services.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [32] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Number porting services from existing carriers.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Number porting services from existing carriers.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [33] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'E911 service for active DIDs.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='E911 service for active DIDs.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [34] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Billing and management of SIP-related services, including domestic calling and applicable taxes and fees.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Billing and management of SIP-related services, including domestic calling and applicable taxes and fees.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [35] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=0 line=None lineRule=None
+
+--- Paragraph [36] ---
+  Style:     'Heading 3'
+  Alignment: None
+  Text:      'SUNY Responsibilities'
+  Run[0]: text='SUNY'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' Responsibilities'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [37] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'SUNY will provide:'
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='SUNY will provide:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [38] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=0 line=None lineRule=None
+
+--- Paragraph [39] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Overall program governance for the SUNY Shared Calling Services Platform.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Overall program governance for the SUNY Shared Calling Services Platform.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [40] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Coordination with AudioCodes and Spectrotel to ensure platform availability and operational integrity.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Coordination with AudioCodes and Spectrotel to ensure platform availability and operational integrity.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [41] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Hosting and oversight of shared SBC infrastructure.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Hosting and oversight of shared SBC infrastructure.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [42] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Network connectivity and integration support through SUNY-approved network services.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Network connectivity and integration support through SUNY-approved network services.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [43] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Administration of billing and recharge mechanisms after the first year of service.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Administration of billing and recharge mechanisms after the first year of service.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [44] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=0 line=None lineRule=None
+
+--- Paragraph [45] ---
+  Style:     'Heading 3'
+  Alignment: None
+  Text:      'Participating Institution Responsibilities'
+  Run[0]: text='Participating Institution Responsibilities'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [46] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The Participating Institution is responsible for:'
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='The Participating Institution is responsible for:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [47] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=0 line=None lineRule=None
+
+--- Paragraph [48] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Campus-level Microsoft 365 and Teams Phone configuration.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Campus-level Microsoft 365 and Teams Phone configuration.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [49] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'End-user support, device deployment, and user assignment.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='End-user support, device deployment, and user assignment.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [50] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Participation in implementation activities required to activate service.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Participation in implementation activities required to activate service.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [51] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Payment of recurring service fees following the first year of service.'
+  List: numId=22, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Payment of recurring service fees following the first year of service.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [52] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Indent: left=720 right=None firstLine=None hanging=None
+  Spacing: before=None after=0 line=None lineRule=None
+
+--- Paragraph [53] ---
+  Style:     'Heading 2'
+  Alignment: None
+  Text:      'PI Agreement'
+  Run[0]: text='PI Agreement'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [54] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'By signing this PIA, the Participating Institution acknowledges:'
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='By signing this PIA, the Participating Institution acknowledges:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [55] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Compliance with SUNY Shared Calling Services Platform requirements'
+  List: numId=23, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Compliance with SUNY Shared Calling Services Platform requirements'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [56] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Responsibility for Teams-side configuration and local operational duties'
+  List: numId=23, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Responsibility for '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='Teams'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='-side configuration and local operational duties'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [57] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Obligation to update this PIA when expanding users, numbers, or SIP requirements'
+  List: numId=23, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Obligation to update this PIA when expanding users, numbers, or SIP requirements'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [58] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Acceptance of recurring service fees beginning in Year 2'
+  List: numId=23, ilvl=0
+  Spacing: before=None after=0 line=None lineRule=None
+  Run[0]: text='Acceptance of recurring service fees beginning in Year 2'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [59] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=0 line=None lineRule=None
+
+--- Paragraph [60] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Run[0]: text=''
+    bold=False italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [61] ---
+  Style:     'Heading 1'
+  Alignment: None
+  Text:      'Service Annual Fees'
+  Run[0]: text='Service Annual Fees'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [62] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'SUNY DTP funding covers these services in Year 1.'
+  Run[0]: text='SUNY DT'
+    bold=False italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='P'
+    bold=False italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=' funding covers these services in Year 1.'
+    bold=False italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [63] ---
+  Style:     'Heading 2'
+  Alignment: None
+  Text:      'Service Component Pricing'
+  Run[0]: text='Service Component Pricing'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [64] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Service Annual Fees: SUNY Digital Transformation Project is covering these costs in year 1'
+  Spacing: before=41 after=None line=None lineRule=None
+  Run[0]: text='Service'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' '
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='Annual'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text=' '
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[4]: text='Fees:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[5]: text=' '
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[6]: text='SUNY Digital Transformation'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[7]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[8]: text='Project'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[9]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[10]: text='is covering'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[11]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[12]: text='these'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[13]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[14]: text='costs'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[15]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[16]: text='in'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[17]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[18]: text='year'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[19]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[20]: text='1'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [65] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=3 after=None line=None lineRule=None
+
+############################################################
+TABLE [0]
+############################################################
+  Rows: 37, Columns: 5
+  Table Style: Normal Table
+  Table Width: 0 type=auto
+  Grid Column Widths (twips): ['4721', '2250', '1120', '1549', '1549']
+
+  --- Row [0] ---
+    Row Height: 231 rule=None
+    Cell [0,0]: ''
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text=''
+    Cell [0,1]: ''
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=None text=''
+    Cell [0,2]: ''
+      Width: 1120 type=dxa
+      Para[0]: style='Table Paragraph' align=None text=''
+    Cell [0,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=None text=''
+    Cell [0,4]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=None text=''
+
+  --- Row [1] ---
+    Row Height: 482 rule=None
+    Cell [1,0]: 'Service Component'
+      Width: 4721 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Service Component'
+        Run[0]: 'Service' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'Component' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [1,1]: 'Unit Price'
+      Width: 2250 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Unit Price'
+        Run[0]: 'Unit' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' Price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [1,2]: '# Months of
+Service'
+      Width: 1120 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='# Months of'
+        Run[0]: '#' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'Months' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[3]: ' of' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+      Para[1]: style='Table Paragraph' align=CENTER text='Service'
+        Run[0]: 'Service' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [1,3]: 'User/Port QTY'
+      Width: 1549 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='User/Port QTY'
+        Run[0]: 'User/Port' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'QTY' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [1,4]: 'Annual Price'
+      Width: 1549 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Annual Price'
+        Run[0]: 'Annual' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'Price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+
+  --- Row [2] ---
+    Row Height: 907 rule=None
+    Cell [2,0]: 'Professional Services to integrate the campus Microsoft O365 tenant with the SUNY AudioCodes SBCs, SBAs, configure E911 ERLs, SBAs, and optional Planning & Design hours.'
+      Width: 4721 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=None text='Professional Services to integrate the campus Microsoft O365 tenant with the SUNY AudioCodes SBCs, SBAs, configure E911 ERLs, SBAs, and optional Planning & Design hours.'
+        Run[0]: 'Professional Services to integrate the campus Microsoft O365 tenant with the SUNY AudioCodes SBCs, SBAs, configure E911 ERLs, SBAs, and optional Planning & Design hours.' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+    Cell [2,1]: ' '
+      Width: 2250 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text=' '
+        Run[0]: ' ' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+    Cell [2,2]: 'N/A'
+      Width: 1120 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='N/A'
+        Run[0]: 'N/A' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+    Cell [2,3]: 'N/A'
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='N/A'
+        Run[0]: 'N/A' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+    Cell [2,4]: ' $         30,862.55 '
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text=' $         30,862.55 '
+        Run[0]: ' $         30,862.55 ' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+
+  --- Row [3] ---
+    Row Height: 272 rule=None
+    Cell [3,0]: 'Microsoft Teams/SBC Calling per user'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='Microsoft Teams/SBC Calling per user'
+        Run[0]: 'Microsoft Teams/SBC Calling per user' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [3,1]: '$2.91 '
+      Width: 2250 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='$2.91 '
+        Run[0]: '$2.91 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [3,2]: '12'
+      Width: 1120 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='12'
+        Run[0]: '12' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [3,3]: '343'
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='343'
+        Run[0]: '343' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [3,4]: ' $         11,977.56 '
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text=' $         11,977.56 '
+        Run[0]: ' $         11,977.56 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+
+  --- Row [4] ---
+    Row Height: 446 rule=None
+    Cell [4,0]: 'Analog Ports: Calling per analog line/port (fax, alarm, elevator, etc…)'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='Analog Ports: Calling per analog line/port (fax, alarm, elevator, etc…)'
+        Run[0]: 'Analog Ports: Calling per analog line/port (fax, alarm, elevator, ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[1]: 'etc' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[2]: '…)' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [4,1]: '$2.91 '
+      Width: 2250 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='$2.91 '
+        Run[0]: '$2.91 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [4,2]: '12'
+      Width: 1120 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='12'
+        Run[0]: '12' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [4,3]: '15'
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='15'
+        Run[0]: '15' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [4,4]: ' $               523.80 '
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text=' $               523.80 '
+        Run[0]: ' $               523.80 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+
+  --- Row [5] ---
+    Row Height: 273 rule=None
+    Cell [5,0]: 'Survivable Branch Appliance/month'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='Survivable Branch Appliance/month'
+        Run[0]: 'Survivable Branch Appliance/month' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [5,1]: '$345.18 '
+      Width: 2250 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='$345.18 '
+        Run[0]: '$345.18 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [5,2]: '12'
+      Width: 1120 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='12'
+        Run[0]: '12' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [5,3]: '0'
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [5,4]: ' $                        -   '
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text=' $                        -   '
+        Run[0]: ' $                        -   ' bold=None italic=None underline=None font=Calibri size=None color=000000
+
+  --- Row [6] ---
+    Row Height: 906 rule=None
+    Cell [6,0]: 'SIP voice calling for all Teams/SBC User(s) and Port(s). Includes SIP concurrent callpaths, new or ported DIDs, unlimited calling domestic US.  Note: must be purchased in increments of 10. Includes estimated surcharges/fees/taxes, etc.'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='SIP voice calling for all Teams/SBC User(s) and Port(s). Includes SIP concurrent callpaths, new or ported DIDs, unlimited calling domestic US.  Note: must be purchased in increments of 10. Includes estimated surcharges/fees/taxes, etc.'
+        Run[0]: 'SIP voice calling for all Teams/SBC User(s) and Port(s). Includes SIP concurrent ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[1]: 'callpaths' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[2]: ', new or ported DIDs, unlimited calling domestic US.  Note: must be purchased in increments of 10. Includes estimated surcharges/fees/taxes, etc.' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [6,1]: '$1.110 '
+      Width: 2250 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='$1.110 '
+        Run[0]: '$1.110 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [6,2]: '12'
+      Width: 1120 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='12'
+        Run[0]: '12' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [6,3]: '358'
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='358'
+        Run[0]: '358' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [6,4]: ' $           4,768.56 '
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text=' $           4,768.56 '
+        Run[0]: ' $           4,768.56 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+
+  --- Row [7] ---
+    Row Height: 445 rule=None
+    Cell [7,0]: 'Toll Free Numbers. Includes estimated surcharges/fees/taxes, etc.'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='Toll Free Numbers. Includes estimated surcharges/fees/taxes, etc.'
+        Run[0]: 'Toll Free Numbers. Includes estimated surcharges/fees/taxes, etc.' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [7,1]: '$2.225 '
+      Width: 2250 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='$2.225 '
+        Run[0]: '$2.225 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [7,2]: '12'
+      Width: 1120 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='12'
+        Run[0]: '12' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [7,3]: '0'
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [7,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+
+  --- Row [8] ---
+    Row Height: 446 rule=None
+    Cell [8,0]: 'Reserved DID Telephone Number– unassigned, parked DID'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='Reserved DID Telephone Number– unassigned, parked DID'
+        Run[0]: 'Reserved DID Telephone Number– unassigned, parked DID' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [8,1]: '$0.25 '
+      Width: 2250 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='$0.25 '
+        Run[0]: '$0.25 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [8,2]: '12'
+      Width: 1120 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Table Paragraph' align=CENTER text='12'
+        Run[0]: '12' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [8,3]: '150'
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='150'
+        Run[0]: '150' bold=None italic=None underline=None font=Calibri size=None color=000000
+    Cell [8,4]: '$450.00 '
+      Width: 1549 type=dxa
+      Vertical Align: bottom
+      Para[0]: style='Normal' align=CENTER text='$450.00 '
+        Run[0]: '$450.00 ' bold=None italic=None underline=None font=Calibri size=None color=000000
+
+  --- Row [9] ---
+    Row Height: 481 rule=None
+    Cell [9,0]: 'International Calling'
+      Width: 4721 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=None text='International Calling'
+        Run[0]: 'International' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'Calling' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [9,1]: ''
+      Width: 6468 type=dxa
+      Grid Span (col merge): 4
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [9,2]: ''
+      Width: 6468 type=dxa
+      Grid Span (col merge): 4
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [9,3]: ''
+      Width: 6468 type=dxa
+      Grid Span (col merge): 4
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [9,4]: ''
+      Width: 6468 type=dxa
+      Grid Span (col merge): 4
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+
+  --- Row [10] ---
+    Row Height: 446 rule=None
+    Cell [10,0]: 'Will be added to direct charge monthly invoice with details.'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='Will be added to direct charge monthly invoice with details.'
+        Run[0]: 'Will' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[1]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[2]: 'be' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[3]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[4]: 'added' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[5]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[6]: 'to' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[7]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[8]: 'direct' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[9]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[10]: 'charge' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[11]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[12]: 'monthly' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[13]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[14]: 'invoice' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[15]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[16]: 'with' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[17]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[18]: 'details.' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [10,1]: 'See International Rate Sheet'
+      Width: 6468 type=dxa
+      Grid Span (col merge): 4
+      Para[0]: style='Table Paragraph' align=CENTER text='See International Rate Sheet'
+        Run[0]: 'See' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[1]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[2]: 'International' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[3]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[4]: 'Rate' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[5]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[6]: 'Sheet' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [10,2]: 'See International Rate Sheet'
+      Width: 6468 type=dxa
+      Grid Span (col merge): 4
+      Para[0]: style='Table Paragraph' align=CENTER text='See International Rate Sheet'
+        Run[0]: 'See' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[1]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[2]: 'International' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[3]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[4]: 'Rate' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[5]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[6]: 'Sheet' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [10,3]: 'See International Rate Sheet'
+      Width: 6468 type=dxa
+      Grid Span (col merge): 4
+      Para[0]: style='Table Paragraph' align=CENTER text='See International Rate Sheet'
+        Run[0]: 'See' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[1]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[2]: 'International' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[3]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[4]: 'Rate' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[5]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[6]: 'Sheet' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [10,4]: 'See International Rate Sheet'
+      Width: 6468 type=dxa
+      Grid Span (col merge): 4
+      Para[0]: style='Table Paragraph' align=CENTER text='See International Rate Sheet'
+        Run[0]: 'See' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[1]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[2]: 'International' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[3]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[4]: 'Rate' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[5]: ' ' bold=None italic=None underline=None font=None size=127000 color=None
+        Run[6]: 'Sheet' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [11] ---
+    Row Height: 481 rule=None
+    Cell [11,0]: 'Teams Handsets'
+      Width: 4721 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Teams Handsets'
+        Run[0]: 'Teams' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'Handsets' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [11,1]: 'Unit Price
+(one time)'
+      Width: 2250 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Unit Price'
+        Run[0]: 'Unit' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' Price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+      Para[1]: style='Table Paragraph' align=CENTER text='(one time)'
+        Run[0]: '(one' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'time)' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [11,2]: 'QTY'
+      Width: 1120 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='QTY'
+        Run[0]: 'QTY' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [11,3]: 'Price to Campus'
+      Width: 1549 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Price to Campus'
+        Run[0]: 'Price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'to' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[3]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[4]: 'Campus' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [11,4]: 'One time price'
+      Width: 1549 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='One time price'
+        Run[0]: 'One' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'time' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[3]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[4]: 'price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+
+  --- Row [12] ---
+    Row Height: 273 rule=None
+    Cell [12,0]: 'TEAMS-C455HD-DBW'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='TEAMS-C455HD-DBW'
+        Run[0]: 'TEAMS-C455HD-DBW' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [12,1]: '$321.32 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$321.32 '
+        Run[0]: '$321.32 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [12,2]: '250'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='250'
+        Run[0]: '250' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [12,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [12,4]: '$80,330.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$80,330.00 '
+        Run[0]: '$80,330.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [13] ---
+    Row Height: 273 rule=None
+    Cell [13,0]: 'EXPANSION_UNIT'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='EXPANSION_UNIT'
+        Run[0]: 'EXPANSION_UNIT' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [13,1]: '$167.96 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$167.96 '
+        Run[0]: '$167.96 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [13,2]: '10'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='10'
+        Run[0]: '10' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [13,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [13,4]: '$1,679.60 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$1,679.60 '
+        Run[0]: '$1,679.60 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [14] ---
+    Row Height: 273 rule=None
+    Cell [14,0]: 'TEAMS-C430HD'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='TEAMS-C430HD'
+        Run[0]: 'TEAMS-C430HD' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [14,1]: '$197.18 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$197.18 '
+        Run[0]: '$197.18 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [14,2]: '10'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='10'
+        Run[0]: '10' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [14,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [14,4]: '$1,971.80 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$1,971.80 '
+        Run[0]: '$1,971.80 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [15] ---
+    Row Height: 272 rule=None
+    Cell [15,0]: 'TEAMS-C436HD'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='TEAMS-C436HD'
+        Run[0]: 'TEAMS-C436HD' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [15,1]: '$268.25 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$268.25 '
+        Run[0]: '$268.25 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [15,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [15,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [15,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [16] ---
+    Row Height: 272 rule=None
+    Cell [16,0]: 'TEAMS-C470HD-DBW'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='TEAMS-C470HD-DBW'
+        Run[0]: 'TEAMS-C470HD-DBW' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [16,1]: '$250.26 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$250.26 '
+        Run[0]: '$250.26 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [16,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [16,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [16,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [17] ---
+    Row Height: 272 rule=None
+    Cell [17,0]: 'IP405HDEPSG'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='IP405HDEPSG'
+        Run[0]: 'IP405HDEPSG' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [17,1]: '$105.33 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$105.33 '
+        Run[0]: '$105.33 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [17,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [17,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [17,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [18] ---
+    Row Height: 273 rule=None
+    Cell [18,0]: 'IP425HDEPSG'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='IP425HDEPSG'
+        Run[0]: 'IP425HDEPSG' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [18,1]: '$163.13 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$163.13 '
+        Run[0]: '$163.13 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [18,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [18,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [18,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [19] ---
+    Row Height: 273 rule=None
+    Cell [19,0]: 'IPP-PS-WR-US-L-10'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='IPP-PS-WR-US-L-10'
+        Run[0]: 'IPP-PS-WR-US-L-10' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [19,1]: '$80.01 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$80.01 '
+        Run[0]: '$80.01 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [19,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [19,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [19,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [20] ---
+    Row Height: 273 rule=None
+    Cell [20,0]: 'IPP-PS-2AWR-US-L-10U'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='IPP-PS-2AWR-US-L-10U'
+        Run[0]: 'IPP-PS-2AWR-US-L-10U' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [20,1]: '$108.98 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$108.98 '
+        Run[0]: '$108.98 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [20,2]: '25'
+      Width: 1120 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='25'
+        Run[0]: '25' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [20,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [20,4]: '$2,724.50 '
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$2,724.50 '
+        Run[0]: '$2,724.50 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [21] ---
+    Row Height: 475 rule=None
+    Cell [21,0]: 'Poly BW 5210 USB-C Headset '
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='Poly BW 5210 USB-C Headset '
+        Run[0]: 'Poly BW 5210 USB-C Headset ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [21,1]: '$64.29 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$64.29 '
+        Run[0]: '$64.29 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [21,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [21,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [21,4]: '$0.00'
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$0.00'
+        Run[0]: '$0.00' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [22] ---
+    Row Height: 475 rule=None
+    Cell [22,0]: 'Microsoft Teams Room Devices'
+      Width: 4721 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=None text='Microsoft Teams Room Devices'
+        Run[0]: 'Microsoft' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'Teams' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[3]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[4]: 'Room' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[5]: ' Devices' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [22,1]: 'Unit Price
+(one time)'
+      Width: 2250 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Unit Price'
+        Run[0]: 'Unit' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' Price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+      Para[1]: style='Table Paragraph' align=CENTER text='(one time)'
+        Run[0]: '(one' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'time)' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [22,2]: 'QTY'
+      Width: 1120 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='QTY'
+        Run[0]: 'QTY' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [22,3]: 'Price to Campus'
+      Width: 1549 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Price to Campus'
+        Run[0]: 'Price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'to' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[3]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[4]: 'Campus' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [22,4]: 'One time price'
+      Width: 1549 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='One time price'
+        Run[0]: 'One' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'time' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[3]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[4]: 'price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+
+  --- Row [23] ---
+    Row Height: 272 rule=None
+    Cell [23,0]: 'RX-15-B01'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RX-15-B01'
+        Run[0]: 'RX-15-B01' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [23,1]: '$197.73 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$197.73 '
+        Run[0]: '$197.73 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [23,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [23,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [23,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [24] ---
+    Row Height: 272 rule=None
+    Cell [24,0]: 'TEAMS-RX-PANEL'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='TEAMS-RX-PANEL'
+        Run[0]: 'TEAMS-RX-PANEL' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [24,1]: '$411.24 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$411.24 '
+        Run[0]: '$411.24 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [24,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [24,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [24,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [25] ---
+    Row Height: 272 rule=None
+    Cell [25,0]: 'RXV200-B20'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RXV200-B20'
+        Run[0]: 'RXV200-B20' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [25,1]: '$2,295.27 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$2,295.27 '
+        Run[0]: '$2,295.27 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [25,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [25,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [25,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [26] ---
+    Row Height: 272 rule=None
+    Cell [26,0]: 'RXV200-B40'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RXV200-B40'
+        Run[0]: 'RXV200-B40' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [26,1]: '$2,916.07 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$2,916.07 '
+        Run[0]: '$2,916.07 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [26,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [26,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [26,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [27] ---
+    Row Height: 272 rule=None
+    Cell [27,0]: 'RXV200-B70'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RXV200-B70'
+        Run[0]: 'RXV200-B70' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [27,1]: '$4,640.51 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$4,640.51 '
+        Run[0]: '$4,640.51 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [27,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [27,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [27,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [28] ---
+    Row Height: 272 rule=None
+    Cell [28,0]: 'RXV200-B360'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RXV200-B360'
+        Run[0]: 'RXV200-B360' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [28,1]: '$2,623.61 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$2,623.61 '
+        Run[0]: '$2,623.61 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [28,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [28,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [28,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [29] ---
+    Row Height: 272 rule=None
+    Cell [29,0]: 'TEAMS-RXV81'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='TEAMS-RXV81'
+        Run[0]: 'TEAMS-RXV81' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [29,1]: '$957.34 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$957.34 '
+        Run[0]: '$957.34 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [29,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [29,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [29,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [30] ---
+    Row Height: 272 rule=None
+    Cell [30,0]: 'TEAMS-RXV81-B10'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='TEAMS-RXV81-B10'
+        Run[0]: 'TEAMS-RXV81-B10' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [30,1]: '$1,306.59 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$1,306.59 '
+        Run[0]: '$1,306.59 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [30,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [30,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [30,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [31] ---
+    Row Height: 272 rule=None
+    Cell [31,0]: 'RXVCam10-CC'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RXVCam10-CC'
+        Run[0]: 'RXVCam10-CC' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [31,1]: '$259.39 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$259.39 '
+        Run[0]: '$259.39 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [31,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [31,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [31,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [32] ---
+    Row Height: 272 rule=None
+    Cell [32,0]: 'RXVCam70'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RXVCam70'
+        Run[0]: 'RXVCam70' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [32,1]: '$1,715.12 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$1,715.12 '
+        Run[0]: '$1,715.12 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [32,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [32,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [32,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [33] ---
+    Row Height: 272 rule=None
+    Cell [33,0]: 'RXVCam50-M'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RXVCam50-M'
+        Run[0]: 'RXVCam50-M' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [33,1]: '$447.54 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$447.54 '
+        Run[0]: '$447.54 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [33,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [33,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [33,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [34] ---
+    Row Height: 272 rule=None
+    Cell [34,0]: 'RXVCam360'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=None text='RXVCam360'
+        Run[0]: 'RXVCam360' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [34,1]: '$909.32 '
+      Width: 2250 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$909.32 '
+        Run[0]: '$909.32 ' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [34,2]: '0'
+      Width: 1120 type=dxa
+      Para[0]: style='Normal' align=CENTER text='0'
+        Run[0]: '0' bold=None italic=None underline=None font=None size=127000 color=None
+    Cell [34,3]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text=''
+    Cell [34,4]: '$0.00 '
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$0.00 '
+        Run[0]: '$0.00 ' bold=None italic=None underline=None font=None size=127000 color=None
+
+  --- Row [35] ---
+    Row Height: 474 rule=None
+    Cell [35,0]: 'Project Totals'
+      Width: 4721 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Project Totals'
+        Run[0]: 'Project' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'Totals' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [35,1]: 'Total Price
+(one time)'
+      Width: 2250 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Total Price'
+        Run[0]: 'Total ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: 'Price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+      Para[1]: style='Table Paragraph' align=CENTER text='(one time)'
+        Run[0]: '(one' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'time)' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [35,2]: 'One Time price
+to campus'
+      Width: 1120 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='One Time price'
+        Run[0]: 'One' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[2]: 'Time' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[3]: ' ' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[4]: 'price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+      Para[1]: style='Table Paragraph' align=CENTER text='to campus'
+        Run[0]: 'to' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' campus' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [35,3]: 'Annual price'
+      Width: 1549 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Table Paragraph' align=CENTER text='Annual price'
+        Run[0]: 'Annual' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+        Run[1]: ' price' bold=True italic=None underline=None font=None size=127000 color=FFFFFF
+    Cell [35,4]: ''
+      Width: 1549 type=dxa
+      Shading: fill=47536C color=auto val=clear
+      Para[0]: style='Normal' align=CENTER text=''
+
+  --- Row [36] ---
+    Row Height: 203 rule=None
+    Cell [36,0]: 'Totals'
+      Width: 4721 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='Totals'
+        Run[0]: 'Totals' bold=True italic=None underline=None font=None size=127000 color=None
+    Cell [36,1]: '$137,829.25'
+      Width: 2250 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$137,829.25'
+        Run[0]: '$' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+        Run[1]: '137,829.25' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+    Cell [36,2]: '$0.00'
+      Width: 1120 type=dxa
+      Para[0]: style='Table Paragraph' align=CENTER text='$0.00'
+        Run[0]: '$0.00' bold=True italic=None underline=None font=None size=127000 color=None
+    Cell [36,3]: '$20,260.80'
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text='$20,260.80'
+        Run[0]: '$' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+        Run[1]: '20,260.80' bold=None italic=None underline=None font=Calibri size=127000 color=000000
+    Cell [36,4]: ''
+      Width: 1549 type=dxa
+      Para[0]: style='Normal' align=CENTER text=''
+
+--- Paragraph [66] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=1 line=None lineRule=None
+
+--- Paragraph [67] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=None line=203 lineRule=exact
+
+--- Paragraph [68] ---
+  Style:     'Heading 1'
+  Alignment: None
+  Text:      'PIA Term'
+  Run[0]: text='PIA Term'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [69] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'This PIA shall be executed upon signature by the Participating Institution (PI). The effective date of this PIA and the commencement of the service term (“PIA Term”) shall begin on the earlier of:'
+  Run[0]: text='This PIA shall be executed upon signature by the Participating Institution (PI). The effective date of this PIA and the commencement of the service term (“PIA Term”) shall begin on the earlier of:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [70] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The date on which the SUNY Shared Calling Services Platform is activated for the PI, defined as the date AudioCodes Session Border Controller (SBC) connectivity and Spectrotel SIP services are enabled for production use for the campus (“Service Activation Date”); or'
+  List: numId=40, ilvl=0
+  Run[0]: text='The date on which the '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='SUNY Shared Calling Services Platform is activated for the PI'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=', defined as the date AudioCodes Session Border Controller (SBC) connectivity and Spectrotel SIP services are enabled for production use for the campus (“Service Activation Date”); '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text='or'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [71] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Six (6) months after the date a purchase order (PO) is issued by the PI for services associated with this PIA.'
+  List: numId=40, ilvl=0
+  Run[0]: text='Six (6) months after the date a purchase order (PO) is issued by the PI'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' for services associated with this PIA.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [72] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Unless otherwise stated in the AudioCodes Statement of Work (SOW) executed between the PI and AudioCodes, the PIA Term shall commence in alignment with the service commencement date defined in the AudioCodes SOW. In the event of a conflict, the service commencement provisions of the AudioCodes SOW shall govern.'
+  Run[0]: text='Unless otherwise stated in the '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='AudioCodes Statement of Work (SOW) executed between the PI and AudioCodes'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=', the PIA Term shall commence in alignment with the service commencement date defined in the AudioCodes SOW. In the event of a conflict, the service commencement provisions of the AudioCodes SOW shall govern.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [73] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Additional users, services, telephone numbers, devices, or call paths may be added during the term of this PIA. Any material changes to service scope or quantities shall require submission of a revised PIA.'
+  Run[0]: text='Additional users, services, telephone numbers, devices, or call paths may be added during the term of this PIA. Any material changes to service scope or quantities shall require submission of a revised PIA.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [74] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Participating Institutions will be responsible for all recurring service costs billed via the SUNY Direct Charge (Recharge) process following the completion of the first year of service.'
+  Run[0]: text='Participating Institutions will be responsible for all recurring service costs billed via the SUNY Direct Charge (Recharge) process following the completion of the first year of service.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [75] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Upon expiration of the initial service term, services shall automatically renew for successive twelve (12) month periods unless otherwise stated in, or governed by, the applicable AudioCodes Statement of Work (SOW) executed between the Participating Institution and AudioCodes. '
+  Run[0]: text='Upon expiration of the initial service term, services shall automatically renew for successive twelve (12) month periods unless otherwise stated in, or governed by, the applicable AudioCodes Statement of Work (SOW) executed between the Participating Institution and AudioCodes.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [76] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=None after=None line=203 lineRule=exact
+
+--- Paragraph [77] ---
+  Style:     'Heading 1'
+  Alignment: None
+  Text:      'PI’s Contact Persons'
+  Run[0]: text='PI’s'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' Contact Persons'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [78] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Technical Coordinator'
+  Run[0]: text='Technical Coordinator'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [79] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The PI designates the following individual as the Technical Coordinator for all technical activity under this PIA, including coordination with SUNY, AudioCodes, and Spectrotel. The Technical Coordinator may contact SUNY for support regarding the Shared Calling Services Platform. The PI will immediately notify SUNY of any change to this designation.'
+  Run[0]: text='The PI designates the following individual as the Technical Coordinator for all technical activity under this PIA, including coordination with SUNY, AudioCodes, and Spectrotel. The Technical Coordinator may contact SUNY for support regarding the Shared Calling Services Platform. The PI will immediately notify SUNY of any change to this designation.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [80] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Name:
+Title:
+Street Address:
+City/State/Zip:
+Phone:
+E-mail:'
+  Indent: left=720 right=None firstLine=None hanging=None
+  Run[0]: text='Name:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='
+Title:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='
+Street Address:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text='
+City/State/Zip:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[4]: text='
+Phone:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[5]: text='
+E-mail:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [81] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Administrative Coordinator'
+  Run[0]: text='Administrative Coordinator'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [82] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The PI designates the following individual as the Administrative Coordinator for all administrative activity under this PIA, including payment, billing inquiries, and contractual coordination. The PI will immediately notify SUNY’s Designated Contact of any change to this designation by the Authorized Signatory.'
+  Run[0]: text='The PI designates the following individual as the Administrative Coordinator for all administrative activity under this PIA, including payment, billing inquiries, and contractual coordination. The PI will immediately notify SUNY’s Designated Contact of any change to this designation by the Authorized Signatory.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [83] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Name:
+Title:
+Street Address:
+City/State/Zip:
+Phone:
+E-mail:'
+  Indent: left=720 right=None firstLine=None hanging=None
+  Run[0]: text='Name:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='
+Title:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='
+Street Address:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text='
+City/State/Zip:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[4]: text='
+Phone:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[5]: text='
+E-mail:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [84] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+
+--- Paragraph [85] ---
+  Style:     'Heading 1'
+  Alignment: None
+  Text:      'Payment'
+  Run[0]: text='Payment'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [86] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The PI agrees to reimburse SUNY for all recurring annual service fees associated with participation in the SUNY Shared Calling Services Platform.'
+  Spacing: before=None after=None line=203 lineRule=exact
+  Run[0]: text='The PI agrees to reimburse SUNY for all recurring annual service fees associated with participation in the SUNY Shared Calling Services Platform.'
+    bold=None italic=None underline=None
+    font_name=None font_size=127000 color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [87] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'State-Operated Campuses or Entities: Will be billed through the SUNY Recharge Process (direct campus billing).'
+  List: numId=34, ilvl=0
+  Spacing: before=None after=None line=203 lineRule=exact
+  Run[0]: text='State-Operated Campuses or Entities:'
+    bold=True italic=None underline=None
+    font_name=None font_size=127000 color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' Will be billed through the SUNY Recharge Process (direct campus billing).'
+    bold=None italic=None underline=None
+    font_name=None font_size=127000 color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [88] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Community Colleges and Non–State-Operated PIs: Will be invoiced through the SUNY Recharge Process (direct campus billing)'
+  List: numId=34, ilvl=0
+  Spacing: before=8 after=None line=203 lineRule=exact
+  Run[0]: text='Community Colleges and Non–State-Operated PIs:'
+    bold=True italic=None underline=None
+    font_name=None font_size=127000 color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=' Will be invoiced through the SUNY Recharge Process (direct campus billing)'
+    bold=None italic=None underline=None
+    font_name=None font_size=127000 color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [89] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+  Spacing: before=10 after=None line=None lineRule=None
+
+--- Paragraph [90] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Participating Institution’s Authorized Signatory'
+  Run[0]: text='Participating Institution’s Authorized Signatory'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [91] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Signature:
+Name:
+Title:
+Address:
+City/State/Zip:
+E-mail:
+Date:'
+  Indent: left=720 right=None firstLine=None hanging=None
+  Run[0]: text='Signature:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='Name:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[4]: text='Title:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[5]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[6]: text='Address:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[7]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[8]: text='City/State/Zip:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[9]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[10]: text='E-mail:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[11]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[12]: text='Date:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [92] ---
+  Style:     'Heading 1'
+  Alignment: None
+  Text:      'Directions'
+  Run[0]: text='Directions'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [93] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'This PIA must be signed by an Authorized Signatory, defined as an individual authorized to enter into agreements and commit funding on behalf of the PI.'
+  List: numId=35, ilvl=0
+  Run[0]: text='This PIA must be signed by an '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='Authorized Signatory'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=', defined as an individual authorized to enter into agreements and commit funding on behalf of the PI.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [94] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'The Technical Coordinator and Administrative Coordinator contact information must be completed in full and kept current for the duration of the PI’s participation in the Shared Calling Services Platform.'
+  List: numId=35, ilvl=0
+  Run[0]: text='The '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='Technical Coordinator'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text=' and '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text='Administrative Coordinator'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[4]: text=' contact information must be completed in full and kept current for the duration of the PI’s participation in the Shared Calling Services Platform.'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [95] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Completed PIAs should be emailed to:
+SharedCallingPIA@SUNY.edu
+(or the SUNY-designated intake address for Shared Calling Services)'
+  List: numId=35, ilvl=0
+  Run[0]: text='Completed PIAs should be emailed to:'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='SharedCallingPIA@SUNY.edu'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[4]: text='(or the SUNY-designated intake address for Shared Calling Services)'
+    bold=None italic=True underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [96] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+
+--- Paragraph [97] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Service-Related Questions:'
+  Run[0]: text='Service-Related Questions'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text=':'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [98] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      'Contact SUNY’s Designated Contact:
+Chief Technology Officer
+State University of New York
+State University Plaza, F301B
+Albany, NY 12246
+CTO@suny.edu '
+  Run[0]: text='Contact SUNY’s Designated Contact:'
+    bold=True italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[1]: text='
+Chief Technology Officer'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[2]: text='
+State University of New York'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[3]: text='
+State University Plaza, F301B'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[4]: text='
+Albany, NY 12246'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[5]: text='
+'
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+  Run[6]: text=' '
+    bold=None italic=None underline=None
+    font_name=None font_size=None color=None
+    highlight=None strike=None subscript=None superscript=None
+
+--- Paragraph [99] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+
+--- Paragraph [100] ---
+  Style:     'Normal'
+  Alignment: None
+  Text:      ''
+
+================================================================================
+IMAGES / EMBEDDED MEDIA
+================================================================================
+  Image 1: image_1.jpg (image/jpeg, 15090 bytes) -> /Users/davidchambers/ClaudeCode/SUNY-PIA/extracted_images/image_1.jpg
+  Footer Image 2: footer_image_2.jpg (image/jpeg, 15090 bytes) -> /Users/davidchambers/ClaudeCode/SUNY-PIA/extracted_images/footer_image_2.jpg
+
+================================================================================
+STYLES USED IN DOCUMENT
+================================================================================
+  'Body Text':
+    base_style=Normal
+    font: name=None size=None bold=True italic=None color=None
+    paragraph_format: alignment=None space_before=None space_after=None line_spacing=None
+  'Heading 1':
+    base_style=Normal
+    font: name=None size=228600 bold=True italic=None color=000000
+    paragraph_format: alignment=None space_before=228600 space_after=None line_spacing=None
+  'Heading 2':
+    base_style=Normal
+    font: name=None size=177800 bold=True italic=None color=000000
+    paragraph_format: alignment=None space_before=228600 space_after=0 line_spacing=None
+  'Heading 3':
+    base_style=Normal
+    font: name=None size=None bold=True italic=None color=000000
+    paragraph_format: alignment=None space_before=127000 space_after=0 line_spacing=None
+  'List Paragraph':
+    base_style=Normal
+    font: name=None size=None bold=None italic=None color=None
+    paragraph_format: alignment=None space_before=None space_after=None line_spacing=None
+  'Normal':
+    base_style=None
+    font: name=None size=None bold=None italic=None color=None
+    paragraph_format: alignment=None space_before=None space_after=None line_spacing=None
+  'Table Paragraph':
+    base_style=Normal
+    font: name=None size=None bold=None italic=None color=None
+    paragraph_format: alignment=None space_before=None space_after=None line_spacing=None
+
+================================================================================
+CORE PROPERTIES
+================================================================================
+  Title:    
+  Subject:  
+  Author:   Taylor Anderson
+  Category: 
+  Comments: 
+  Created:  2026-02-06 22:36:00+00:00
+  Modified: 2026-02-06 22:36:00+00:00
+  Last Modified By: Paul  Miller
+  Revision: 2
+
+================================================================================
+EXTRACTION COMPLETE
+================================================================================
