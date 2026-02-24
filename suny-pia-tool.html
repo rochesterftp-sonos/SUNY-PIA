@@ -1044,7 +1044,7 @@
 
                 // --- Build document children from template ---
                 const children = [titleBlock, spacer()];
-                for (const item of PIA_DOC_TEMPLATE) {
+                for (const item of docTemplate) {
                     switch (item.type) {
                         case 'h1': children.push(hdr(HeadingLevel.HEADING_1, item.text)); break;
                         case 'h2': children.push(hdr(HeadingLevel.HEADING_2, item.text)); break;
