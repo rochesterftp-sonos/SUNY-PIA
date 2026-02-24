@@ -922,7 +922,7 @@
                 ]}));
 
                 // Handset rows
-                handsets.forEach(h => {
+                docHandsets.forEach(h => {
                     tableRows.push(new TableRow({ children: [
                         dataCell(h.sku, AlignmentType.LEFT),
                         dataCellCenter(formatCurrency(h.price)),
@@ -942,7 +942,7 @@
                 ]}));
 
                 // MTR rows
-                mtr.forEach(m => {
+                docMtr.forEach(m => {
                     tableRows.push(new TableRow({ children: [
                         dataCell(m.sku, AlignmentType.LEFT),
                         dataCellCenter(formatCurrency(m.price)),
@@ -1316,13 +1316,14 @@
                     html += `<tr><td style="${tdStyle}">Will be added to direct charge monthly invoice with details.</td><td colspan="4" style="${tdCenter}">See International Rate Sheet</td></tr>`;
                     // Handsets header
                     const handsetsLabel = platform === 'zoom' ? 'Zoom Handsets' : 'Teams Handsets';
-                    html += `<tr><th style="${thStyle}text-align:left;">Teams Handsets</th><th style="${thStyle}">Unit Price (one time)</th><th style="${thStyle}">QTY</th><th style="${thStyle}">Price to Campus</th><th style="${thStyle}">One time price</th></tr>`;
-                    handsets.forEach(h => {
+                    html += `<tr><th style="${thStyle}text-align:left;">${handsetsLabel}</th><th style="${thStyle}">Unit Price (one time)</th><th style="${thStyle}">QTY</th><th style="${thStyle}">Price to Campus</th><th style="${thStyle}">One time price</th></tr>`;
+                    docHandsets.forEach(h => {
                         html += `<tr><td style="${tdStyle}">${h.sku}</td><td style="${tdCenter}">${formatCurrency(h.price)}</td><td style="${tdCenter}">${h.qty}</td><td style="${tdCenter}"></td><td style="${tdCenter}">${formatCurrency(h.price * h.qty)}</td></tr>`;
                     });
                     // MTR header
-                    html += `<tr><th style="${thStyle}text-align:left;">Microsoft Teams Room Devices</th><th style="${thStyle}">Unit Price (one time)</th><th style="${thStyle}">QTY</th><th style="${thStyle}">Price to Campus</th><th style="${thStyle}">One time price</th></tr>`;
-                    mtr.forEach(m => {
+                    const mtrLabel = platform === 'zoom' ? 'Zoom Room Devices' : 'Microsoft Teams Room Devices';
+                    html += `<tr><th style="${thStyle}text-align:left;">${mtrLabel}</th><th style="${thStyle}">Unit Price (one time)</th><th style="${thStyle}">QTY</th><th style="${thStyle}">Price to Campus</th><th style="${thStyle}">One time price</th></tr>`;
+                    docMtr.forEach(m => {
                         html += `<tr><td style="${tdStyle}">${m.sku}</td><td style="${tdCenter}">${formatCurrency(m.price)}</td><td style="${tdCenter}">${m.qty}</td><td style="${tdCenter}"></td><td style="${tdCenter}">${formatCurrency(m.price * m.qty)}</td></tr>`;
                     });
                     // Totals header
@@ -1834,7 +1835,7 @@
         function HandsetsTab({ handsets, onChange, totalPhonesQty, totalExpansionUnits, totalPhonesCost, platform = 'teams' }) {
             return (
                 <div className="bg-white p-6 rounded-lg shadow">
-                    <h2 className="text-2xl font-bold mb-6 text-blue-900">Teams & IP Handsets</h2>
+                    <h2 className="text-2xl font-bold mb-6 text-blue-900">{platform === "zoom" ? "Zoom & IP Handsets" : "Teams & IP Handsets"}</h2>
                     <table className="w-full border-collapse mb-6">
                         <thead>
                             <tr className="bg-gray-200">
@@ -1888,7 +1889,7 @@
         function MtrTab({ mtr, onChange, totalMtrCost, platform = 'teams' }) {
             return (
                 <div className="bg-white p-6 rounded-lg shadow">
-                    <h2 className="text-2xl font-bold mb-6 text-blue-900">Microsoft Teams Rooms (MTR)</h2>
+                    <h2 className="text-2xl font-bold mb-6 text-blue-900">{platform === "zoom" ? "Zoom Rooms" : "Microsoft Teams Rooms (MTR)"}</h2>
                     <table className="w-full border-collapse mb-6">
                         <thead>
                             <tr className="bg-gray-200">
