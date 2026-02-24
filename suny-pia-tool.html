@@ -530,6 +530,14 @@
             const zoomTotalMtrCost = zoomMtr.reduce((sum, m) => sum + (m.price * m.qty), 0);
             const zoomMtrProSvcQty = zoomMtr.find(m => m.sku === "ZOOM-PRO-SVC")?.qty || 0;
 
+
+            const totalPhonesQty = handsets.reduce((sum, h) => sum + h.qty, 0);
+            const totalExpansionUnits = handsets.find(h => h.sku === "EXPANSION_UNIT")?.qty || 0;
+            const totalPhonesCost = handsets.reduce((sum, h) => sum + (h.price * h.qty), 0);
+
+            const totalMtrCost = mtr.reduce((sum, m) => sum + (m.price * m.qty), 0);
+            const mtrProSvcQty = mtr.find(m => m.sku === "MTR-PRO-SVC")?.qty || 0;
+
             // Active platform helpers
             const activeCallData = platform === "zoom" ? zoomCallData : teamsCallData;
             const activeCosts = platform === "zoom" ? zoomCosts : costs;
@@ -538,13 +546,6 @@
             const activeTotalPhonesCost = platform === "zoom" ? zoomTotalPhonesCost : totalPhonesCost;
             const activeTotalMtrCost = platform === "zoom" ? zoomTotalMtrCost : totalMtrCost;
             const activeMtrProSvcQty = platform === "zoom" ? zoomMtrProSvcQty : mtrProSvcQty;
-
-            const totalPhonesQty = handsets.reduce((sum, h) => sum + h.qty, 0);
-            const totalExpansionUnits = handsets.find(h => h.sku === "EXPANSION_UNIT")?.qty || 0;
-            const totalPhonesCost = handsets.reduce((sum, h) => sum + (h.price * h.qty), 0);
-
-            const totalMtrCost = mtr.reduce((sum, m) => sum + (m.price * m.qty), 0);
-            const mtrProSvcQty = mtr.find(m => m.sku === "MTR-PRO-SVC")?.qty || 0;
 
             // Reset all fields to defaults
             const resetAll = () => {
