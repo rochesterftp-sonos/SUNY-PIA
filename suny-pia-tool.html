@@ -11,7 +11,7 @@
     <script src="https://unpkg.com/docx@8.2.0/build/index.iife.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
     <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
     <div id="root"></div>
@@ -1234,6 +1234,7 @@
             };
 
             const generatePDFDocument = () => {
+                const { jsPDF } = window.jspdf;
                 const docCallData = platform === 'zoom' ? zoomCallData : teamsCallData;
                 const docHandsets = platform === 'zoom' ? zoomHandsets : handsets;
                 const docMtr = platform === 'zoom' ? zoomMtr : mtr;
@@ -1262,166 +1263,409 @@
                     { name: "Reserved DID Telephone Number", price: "$0.25", months: "12", qty: docCallData.reservedDIDs, annual: 0.25 * docCallData.reservedDIDs * 12 }
                 ];
 
-                const renderTemplate = (items) => {
-                    let h1 = 0, h2 = 0, h3 = 0;
-                    return items.map(item => {
-                        switch (item.type) {
-                            case 'h1':
-                                h1++; h2 = 0; h3 = 0;
-                                return `<h1 style="font-family:Calibri;font-size:18pt;font-weight:bold;text-transform:uppercase;font-variant:small-caps;border-bottom:1px solid #595959;padding-bottom:4px;margin-top:18px;margin-bottom:6px;">${h1}&nbsp;&nbsp;&nbsp;${item.text.replace(/\*\*/g,'')}</h1>`;
-                            case 'h2':
-                                h2++; h3 = 0;
-                                return `<h2 style="font-family:Calibri;font-size:14pt;font-weight:bold;text-transform:uppercase;font-variant:small-caps;margin-top:12px;margin-bottom:5px;">${h1}.${h2}&nbsp;&nbsp;&nbsp;${item.text.replace(/\*\*/g,'')}</h2>`;
-                            case 'h3':
-                                h3++;
-                                return `<h3 style="font-family:Calibri;font-size:11pt;font-weight:bold;margin-top:8px;margin-bottom:3px;margin-left:36px;">${h1}.${h2}.${h3}&nbsp;&nbsp;&nbsp;${item.text}</h3>`;
-                            case 'p':
-                                return `<p style="font-family:Calibri;font-size:11pt;margin-bottom:6px;">${item.text.replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>').replace('{{campusName}}', campusName).replace(/\n/g,'<br/>')}</p>`;
-                            case 'bold':
-                                return `<p style="font-family:Calibri;font-size:11pt;font-weight:bold;">${item.text}</p>`;
-                            case 'spacer':
-                                return `<div style="height:8px;"></div>`;
-                            case 'pageBreak':
-                                return `<div style="page-break-before:always;"></div>`;
-                            case 'bullets':
-                                return `<ul style="font-family:Calibri;font-size:11pt;margin-left:24px;margin-bottom:6px;">${item.items.map(t => `<li style="margin-bottom:3px;">${t.replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>').replace(/\n/g,'<br/>')}</li>`).join('')}</ul>`;
-                            case 'numbered':
-                                return `<ol style="font-family:Calibri;font-size:11pt;margin-left:24px;margin-bottom:6px;">${item.items.map(t => `<li style="margin-bottom:3px;">${t.replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>').replace(/\n/g,'<br/>')}</li>`).join('')}</ol>`;
-                            case 'fields':
-                                return item.labels.map(f => `<p style="font-family:Calibri;font-size:11pt;font-weight:bold;margin-left:36px;">${f}</p>`).join('');
-                            case 'table':
-                                return buildPricingTableHTML(recurringRows, usersAndAnalog, docRecurringAnnual, totalPhonesCostDoc, totalMtrCostDoc, mtrProSvcQtyDoc, amountFunded);
-                            default:
-                                return '';
-                        }
-                    }).join('');
-                };
-
-                const buildPricingTableHTML = (recurringRows, usersAndAnalog, docRecurringAnnual, totalPhonesCostDoc, totalMtrCostDoc, mtrProSvcQtyDoc, amountFunded) => {
-                    const thStyle = 'background:#47536C;color:#fff;font-weight:bold;font-family:Calibri;font-size:10pt;padding:4px 6px;border:1px solid #000;text-align:center;';
-                    const tdStyle = 'font-family:Calibri;font-size:10pt;padding:4px 6px;border:1px solid #000;';
-                    const tdCenter = tdStyle + 'text-align:center;';
-                    const tdRight = tdStyle + 'text-align:right;';
-
-                    let html = '<table style="width:100%;border-collapse:collapse;margin-bottom:8px;">';
-                    // Service header
-                    html += `<tr><th style="${thStyle}text-align:left;">Service Component</th><th style="${thStyle}">Unit Price</th><th style="${thStyle}"># Months</th><th style="${thStyle}">Qty</th><th style="${thStyle}">Annual Price</th></tr>`;
-                    // Pro services
-                    html += `<tr><td style="${tdStyle}">Professional Services</td><td style="${tdCenter}">&nbsp;</td><td style="${tdCenter}">N/A</td><td style="${tdCenter}">N/A</td><td style="${tdCenter}">${formatCurrency(docCosts.totalNR + mtrProSvcQtyDoc * 3313.69)}</td></tr>`;
-                    // Recurring
-                    recurringRows.forEach(r => {
-                        html += `<tr><td style="${tdStyle}">${r.name}</td><td style="${tdCenter}">${r.price}</td><td style="${tdCenter}">${r.months}</td><td style="${tdCenter}">${r.qty}</td><td style="${tdCenter}">${formatCurrency(r.annual)}</td></tr>`;
-                    });
-                    // International header
-                    html += `<tr><th style="${thStyle}text-align:left;">International Calling</th><th colspan="4" style="${thStyle}">&nbsp;</th></tr>`;
-                    html += `<tr><td style="${tdStyle}">Will be added to direct charge monthly invoice with details.</td><td colspan="4" style="${tdCenter}">See International Rate Sheet</td></tr>`;
-                    // Handsets header
-                    const handsetsLabel = platform === 'zoom' ? 'Zoom Handsets' : 'Teams Handsets';
-                    html += `<tr><th style="${thStyle}text-align:left;">${handsetsLabel}</th><th style="${thStyle}">Unit Price (one time)</th><th style="${thStyle}">QTY</th><th style="${thStyle}">Price to Campus</th><th style="${thStyle}">One time price</th></tr>`;
-                    docHandsets.forEach(h => {
-                        html += `<tr><td style="${tdStyle}">${h.sku}</td><td style="${tdCenter}">${formatCurrency(h.price)}</td><td style="${tdCenter}">${h.qty}</td><td style="${tdCenter}"></td><td style="${tdCenter}">${formatCurrency(h.price * h.qty)}</td></tr>`;
-                    });
-                    // MTR header
-                    const mtrLabel = platform === 'zoom' ? 'Zoom Room Devices' : 'Microsoft Teams Room Devices';
-                    html += `<tr><th style="${thStyle}text-align:left;">${mtrLabel}</th><th style="${thStyle}">Unit Price (one time)</th><th style="${thStyle}">QTY</th><th style="${thStyle}">Price to Campus</th><th style="${thStyle}">One time price</th></tr>`;
-                    docMtr.forEach(m => {
-                        html += `<tr><td style="${tdStyle}">${m.sku}</td><td style="${tdCenter}">${formatCurrency(m.price)}</td><td style="${tdCenter}">${m.qty}</td><td style="${tdCenter}"></td><td style="${tdCenter}">${formatCurrency(m.price * m.qty)}</td></tr>`;
-                    });
-                    // Totals header
-                    html += `<tr><th style="${thStyle}text-align:left;">Project Totals</th><th style="${thStyle}">Total Price (one time)</th><th style="${thStyle}">One Time to campus</th><th style="${thStyle}">Annual price</th><th style="${thStyle}">&nbsp;</th></tr>`;
-                    html += `<tr><td style="${tdStyle}font-weight:bold;text-align:center;">Totals</td><td style="${tdCenter}">${formatCurrency(amountFunded)}</td><td style="${tdCenter}">${formatCurrency(0)}</td><td style="${tdCenter}">${formatCurrency(docRecurringAnnual)}</td><td style="${tdCenter}"></td></tr>`;
-                    html += '</table>';
-                    return html;
-                };
-
                 const logoB64Clean = SUNY_LOGO_B64.replace(/\s/g, '');
                 const logoDataUrl = 'data:image/png;base64,' + logoB64Clean;
 
-                const htmlContent = `
-                    <div id="pia-pdf-content" style="font-family:Calibri,sans-serif;color:#000;padding:0;">
-                        <div style="margin-bottom:12px;">
-                            <table style="width:100%;border-collapse:collapse;">
-                                <tr>
-                                    <td style="width:40%;vertical-align:middle;padding:0;"><img src="${logoDataUrl}" style="height:90px;max-width:200px;" /></td>
-                                    <td style="width:60%;vertical-align:middle;text-align:center;border:1px solid #000;padding:8px;">
-                                        <div style="font-weight:bold;font-size:11.5pt;">PARTICIPATING</div>
-                                        <div style="font-weight:bold;font-size:11.5pt;">INSTITUTION AGREEMENT (PIA)</div>
-                                        <div style="height:6px;"></div>
-                                        <div style="font-weight:bold;font-size:11.5pt;">SUNY Shared Calling Services with</div>
-                                        <div style="font-weight:bold;font-size:11.5pt;">Audiocodes</div>
-                                        <div style="height:6px;"></div>
-                                        <div style="font-weight:bold;font-size:11.5pt;">(SUNY Shared Calling Services Platform)</div>
-                                    </td>
-                                </tr>
-                            </table>
-                        </div>
-                        ${renderTemplate(docTemplate)}
-                    </div>`;
+                // --- Native jsPDF rendering ---
+                const pdf = new jsPDF({ unit: 'pt', format: 'letter', orientation: 'portrait' });
+                const pageW = pdf.internal.pageSize.getWidth();   // 612
+                const pageH = pdf.internal.pageSize.getHeight();  // 792
+                const mLeft = 36;    // 0.5in
+                const mRight = 36;
+                const mTop = 50;     // space below header
+                const mBottom = 55;  // space above footer
+                const contentW = pageW - mLeft - mRight;
+                let curY = mTop;
+                let pageNum = 1;
 
-                // Create container — must be on-screen for html2canvas to render
-                // Width = page width (8.5in) minus left margin (0.39in) minus right margin (0.17in) = 7.94in
-                const container = document.createElement('div');
-                container.style.position = 'absolute';
-                container.style.left = '0';
-                container.style.top = '0';
-                container.style.width = '7.94in';
-                container.style.zIndex = '-9999';
-                container.style.opacity = '0';
-                container.style.overflow = 'visible';
-                container.innerHTML = htmlContent;
-                document.body.appendChild(container);
+                const addHeaderFooter = (pg) => {
+                    pdf.setPage(pg);
+                    pdf.setFontSize(9);
+                    pdf.setFont('helvetica', 'normal');
+                    pdf.setTextColor(0, 0, 0);
+                    pdf.text('SUNY Shared Calling Services Platform - PIA', mLeft, 28);
+                    try { pdf.addImage(logoDataUrl, 'PNG', pageW - 120, pageH - 42, 90, 32); } catch(e) {}
+                };
 
-                // Wait for logo image to load before generating PDF
-                const imgs = container.querySelectorAll('img');
-                const imgPromises = Array.from(imgs).map(img => {
-                    if (img.complete) return Promise.resolve();
-                    return new Promise(resolve => { img.onload = resolve; img.onerror = resolve; });
+                const newPage = () => {
+                    pdf.addPage();
+                    pageNum++;
+                    curY = mTop;
+                };
+
+                const ensureSpace = (needed) => {
+                    if (curY + needed > pageH - mBottom) {
+                        newPage();
+                    }
+                };
+
+                // Word-wrap helper: splits text into lines that fit within maxWidth
+                const wrapText = (text, fontSize, fontStyle) => {
+                    pdf.setFontSize(fontSize);
+                    pdf.setFont('helvetica', fontStyle || 'normal');
+                    return pdf.splitTextToSize(text, contentW);
+                };
+
+                const wrapTextWidth = (text, fontSize, fontStyle, maxW) => {
+                    pdf.setFontSize(fontSize);
+                    pdf.setFont('helvetica', fontStyle || 'normal');
+                    return pdf.splitTextToSize(text, maxW);
+                };
+
+                const drawWrapped = (text, fontSize, fontStyle, indent, extraSpacing) => {
+                    const indentPx = indent || 0;
+                    pdf.setFontSize(fontSize);
+                    pdf.setFont('helvetica', fontStyle || 'normal');
+                    pdf.setTextColor(0, 0, 0);
+                    const lines = pdf.splitTextToSize(text, contentW - indentPx);
+                    const lineH = fontSize * 1.3;
+                    lines.forEach(line => {
+                        ensureSpace(lineH);
+                        pdf.text(line, mLeft + indentPx, curY);
+                        curY += lineH;
+                    });
+                    curY += (extraSpacing || 2);
+                };
+
+                // Draw text with inline bold (**text**) support
+                const drawRichText = (text, fontSize, indent, extraSpacing) => {
+                    const indentPx = indent || 0;
+                    const maxW = contentW - indentPx;
+                    const cleanText = text.replace(/\*\*(.*?)\*\*/g, '$1').replace('{{campusName}}', campusName);
+                    pdf.setFontSize(fontSize);
+                    pdf.setFont('helvetica', 'normal');
+                    const lines = pdf.splitTextToSize(cleanText, maxW);
+                    const lineH = fontSize * 1.3;
+
+                    // For each wrapped line, find bold segments and render them
+                    const fullText = text.replace('{{campusName}}', campusName);
+                    // Build a flat array of {text, bold} segments
+                    const segments = [];
+                    let remaining = fullText;
+                    while (remaining.length > 0) {
+                        const bStart = remaining.indexOf('**');
+                        if (bStart === -1) {
+                            segments.push({ text: remaining, bold: false });
+                            break;
+                        }
+                        if (bStart > 0) segments.push({ text: remaining.substring(0, bStart), bold: false });
+                        remaining = remaining.substring(bStart + 2);
+                        const bEnd = remaining.indexOf('**');
+                        if (bEnd === -1) {
+                            segments.push({ text: remaining, bold: true });
+                            break;
+                        }
+                        segments.push({ text: remaining.substring(0, bEnd), bold: true });
+                        remaining = remaining.substring(bEnd + 2);
+                    }
+
+                    // Now render line by line from the wrapped lines, mapping bold
+                    let charIdx = 0;
+                    lines.forEach(line => {
+                        ensureSpace(lineH);
+                        // Find which segments cover this line
+                        let x = mLeft + indentPx;
+                        let lineCharsLeft = line.length;
+                        let segIdx = 0;
+                        let segCharIdx = 0;
+
+                        // Walk through segments to find where charIdx starts
+                        let tempIdx = 0;
+                        let sIdx = 0;
+                        let sCharIdx = 0;
+                        while (tempIdx < charIdx && sIdx < segments.length) {
+                            const seg = segments[sIdx];
+                            const left = seg.text.length - sCharIdx;
+                            if (tempIdx + left <= charIdx) {
+                                tempIdx += left;
+                                sIdx++;
+                                sCharIdx = 0;
+                            } else {
+                                sCharIdx += (charIdx - tempIdx);
+                                tempIdx = charIdx;
+                            }
+                        }
+
+                        // Render chunks of the line with correct bold/normal
+                        let lineRendered = 0;
+                        while (lineRendered < lineCharsLeft && sIdx < segments.length) {
+                            const seg = segments[sIdx];
+                            const available = seg.text.length - sCharIdx;
+                            const take = Math.min(available, lineCharsLeft - lineRendered);
+                            const chunk = seg.text.substring(sCharIdx, sCharIdx + take);
+
+                            pdf.setFont('helvetica', seg.bold ? 'bold' : 'normal');
+                            pdf.text(chunk, x, curY);
+                            x += pdf.getTextWidth(chunk);
+
+                            lineRendered += take;
+                            sCharIdx += take;
+                            if (sCharIdx >= seg.text.length) {
+                                sIdx++;
+                                sCharIdx = 0;
+                            }
+                        }
+                        charIdx += line.length;
+                        // Skip whitespace that was consumed by word-wrap
+                        const fullPlain = segments.map(s => s.text).join('');
+                        while (charIdx < fullPlain.length && fullPlain[charIdx] === ' ') charIdx++;
+                        curY += lineH;
+                    });
+                    curY += (extraSpacing || 2);
+                };
+
+                // --- Title block ---
+                try { pdf.addImage(logoDataUrl, 'PNG', mLeft, curY, 140, 55); } catch(e) {}
+                // PIA box on right
+                const boxX = pageW / 2 + 10;
+                const boxW = pageW / 2 - 10 - mRight;
+                const boxY = curY;
+                const boxH = 80;
+                pdf.setDrawColor(0);
+                pdf.setLineWidth(1);
+                pdf.rect(boxX, boxY, boxW, boxH);
+                pdf.setFontSize(11);
+                pdf.setFont('helvetica', 'bold');
+                const titleLines = [
+                    'PARTICIPATING',
+                    'INSTITUTION AGREEMENT (PIA)',
+                    '',
+                    'SUNY Shared Calling Services with',
+                    'Audiocodes',
+                    '',
+                    '(SUNY Shared Calling Services Platform)'
+                ];
+                let titleY = boxY + 13;
+                titleLines.forEach(line => {
+                    if (line === '') { titleY += 4; return; }
+                    const tw = pdf.getTextWidth(line);
+                    pdf.text(line, boxX + (boxW - tw) / 2, titleY);
+                    titleY += 12;
                 });
+                curY += boxH + 16;
 
-                Promise.all(imgPromises).then(() => {
-                    const element = container.querySelector('#pia-pdf-content');
-                    const opt = {
-                        margin: [0.5, 0.17, 0.65, 0.39],
-                        filename: `${campusName}_${platform === "zoom" ? "Zoom" : "Teams"}_PIA.pdf`,
-                        image: { type: 'jpeg', quality: 0.95 },
-                        html2canvas: {
-                            scale: 1.5,
-                            useCORS: true,
-                            logging: false
-                        },
-                        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' },
-                        pagebreak: { mode: ['css'], avoid: ['tr', 'li'] }
+                // --- Render template items ---
+                let h1 = 0, h2 = 0, h3 = 0;
+
+                const renderItem = (item) => {
+                    switch (item.type) {
+                        case 'h1': {
+                            h1++; h2 = 0; h3 = 0;
+                            ensureSpace(30);
+                            curY += 10;
+                            pdf.setFontSize(16);
+                            pdf.setFont('helvetica', 'bold');
+                            pdf.setTextColor(0, 0, 0);
+                            const heading = `${h1}   ${item.text.replace(/\*\*/g, '').toUpperCase()}`;
+                            pdf.text(heading, mLeft, curY);
+                            curY += 4;
+                            pdf.setDrawColor(89, 89, 89);
+                            pdf.setLineWidth(0.5);
+                            pdf.line(mLeft, curY, pageW - mRight, curY);
+                            curY += 10;
+                            break;
+                        }
+                        case 'h2': {
+                            h2++; h3 = 0;
+                            ensureSpace(22);
+                            curY += 6;
+                            pdf.setFontSize(13);
+                            pdf.setFont('helvetica', 'bold');
+                            pdf.setTextColor(0, 0, 0);
+                            const subheading = `${h1}.${h2}   ${item.text.replace(/\*\*/g, '').toUpperCase()}`;
+                            pdf.text(subheading, mLeft, curY);
+                            curY += 10;
+                            break;
+                        }
+                        case 'h3': {
+                            h3++;
+                            ensureSpace(18);
+                            curY += 4;
+                            pdf.setFontSize(11);
+                            pdf.setFont('helvetica', 'bold');
+                            pdf.setTextColor(0, 0, 0);
+                            pdf.text(`${h1}.${h2}.${h3}   ${item.text}`, mLeft + 24, curY);
+                            curY += 10;
+                            break;
+                        }
+                        case 'p': {
+                            // Handle newlines in text
+                            const parts = item.text.replace('{{campusName}}', campusName).split('\n');
+                            parts.forEach(part => {
+                                if (part.includes('**')) {
+                                    drawRichText(part, 10, 0, 3);
+                                } else {
+                                    drawWrapped(part, 10, 'normal', 0, 3);
+                                }
+                            });
+                            break;
+                        }
+                        case 'bold': {
+                            drawWrapped(item.text, 10, 'bold', 0, 3);
+                            break;
+                        }
+                        case 'spacer': {
+                            curY += 6;
+                            break;
+                        }
+                        case 'pageBreak': {
+                            newPage();
+                            break;
+                        }
+                        case 'bullets': {
+                            item.items.forEach(t => {
+                                const cleanText = t.replace(/\*\*(.*?)\*\*/g, '$1').replace(/\n/g, ' ');
+                                pdf.setFontSize(10);
+                                pdf.setFont('helvetica', 'normal');
+                                const lines = pdf.splitTextToSize(cleanText, contentW - 30);
+                                const blockH = lines.length * 13;
+                                ensureSpace(blockH);
+                                // bullet character
+                                pdf.setFontSize(10);
+                                pdf.text('\u2022', mLeft + 12, curY);
+                                // Check if bold segments exist
+                                if (t.includes('**')) {
+                                    drawRichText(t.replace(/\n/g, ' '), 10, 24, 2);
+                                } else {
+                                    const parts = t.split('\n');
+                                    parts.forEach((part, pi) => {
+                                        drawWrapped(part, 10, 'normal', pi === 0 ? 24 : 24, 1);
+                                    });
+                                }
+                                curY += 1;
+                            });
+                            curY += 3;
+                            break;
+                        }
+                        case 'numbered': {
+                            item.items.forEach((t, idx) => {
+                                const cleanText = t.replace(/\*\*(.*?)\*\*/g, '$1').replace(/\n/g, ' ');
+                                pdf.setFontSize(10);
+                                pdf.setFont('helvetica', 'normal');
+                                const lines = pdf.splitTextToSize(cleanText, contentW - 30);
+                                const blockH = lines.length * 13;
+                                ensureSpace(blockH);
+                                pdf.text(`${idx + 1}.`, mLeft + 12, curY);
+                                if (t.includes('**')) {
+                                    drawRichText(t.replace(/\n/g, ' '), 10, 24, 2);
+                                } else {
+                                    drawWrapped(t.replace(/\n/g, ' '), 10, 'normal', 24, 2);
+                                }
+                                curY += 1;
+                            });
+                            curY += 3;
+                            break;
+                        }
+                        case 'fields': {
+                            item.labels.forEach(f => {
+                                ensureSpace(16);
+                                pdf.setFontSize(10);
+                                pdf.setFont('helvetica', 'bold');
+                                pdf.text(f, mLeft + 24, curY);
+                                // Underline for fill-in
+                                const labelW = pdf.getTextWidth(f);
+                                pdf.setDrawColor(0);
+                                pdf.setLineWidth(0.3);
+                                pdf.line(mLeft + 24 + labelW + 4, curY, mLeft + 24 + labelW + 200, curY);
+                                curY += 15;
+                            });
+                            curY += 4;
+                            break;
+                        }
+                        case 'table': {
+                            renderPricingTable();
+                            break;
+                        }
+                    }
+                };
+
+                // --- Pricing table renderer ---
+                const renderPricingTable = () => {
+                    const colWidths = [contentW * 0.42, contentW * 0.14, contentW * 0.12, contentW * 0.12, contentW * 0.20];
+                    const rowH = 18;
+                    const headerBg = [71, 83, 108]; // #47536C
+                    const fontSize = 8;
+
+                    const drawTableRow = (cells, isHeader, colDefs) => {
+                        const cols = colDefs || colWidths;
+                        ensureSpace(rowH + 4);
+                        let x = mLeft;
+                        cells.forEach((cell, i) => {
+                            const w = cols[i];
+                            if (isHeader) {
+                                pdf.setFillColor(...headerBg);
+                                pdf.rect(x, curY - 12, w, rowH, 'F');
+                                pdf.setTextColor(255, 255, 255);
+                                pdf.setFont('helvetica', 'bold');
+                            } else {
+                                pdf.setTextColor(0, 0, 0);
+                                pdf.setFont('helvetica', 'normal');
+                            }
+                            pdf.setDrawColor(0);
+                            pdf.setLineWidth(0.3);
+                            pdf.rect(x, curY - 12, w, rowH);
+                            pdf.setFontSize(fontSize);
+                            // First column left-aligned, rest centered
+                            if (i === 0) {
+                                const lines = pdf.splitTextToSize(cell, w - 6);
+                                pdf.text(lines[0] || '', x + 3, curY);
+                            } else {
+                                const tw = pdf.getTextWidth(cell);
+                                pdf.text(cell, x + (w - tw) / 2, curY);
+                            }
+                            x += w;
+                        });
+                        curY += rowH;
                     };
 
-                    html2pdf().set(opt).from(element).toPdf().get('pdf').then((pdf) => {
-                        const totalPages = pdf.internal.getNumberOfPages();
-                        const pageWidth = pdf.internal.pageSize.getWidth();
-                        const pageHeight = pdf.internal.pageSize.getHeight();
-
-                        for (let i = 1; i <= totalPages; i++) {
-                            pdf.setPage(i);
-                            // Header line
-                            pdf.setFontSize(10);
-                            pdf.setTextColor(0, 0, 0);
-                            pdf.text('SUNY Shared Calling Services Platform - PIA', 0.39, 0.35);
-                            // Page number centered
-                            pdf.setFontSize(9);
-                            const pageText = `Page ${i} of ${totalPages}`;
-                            const textWidth = pdf.getStringUnitWidth(pageText) * 9 / 72;
-                            pdf.text(pageText, (pageWidth - textWidth) / 2, pageHeight - 0.3);
-                            // Logo in footer far right
-                            try {
-                                pdf.addImage(logoDataUrl, 'PNG', pageWidth - 1.5, pageHeight - 0.55, 1.2, 0.42);
-                            } catch(e) { /* skip if logo fails */ }
-                        }
-                        pdf.save(`${campusName}_${platform === "zoom" ? "Zoom" : "Teams"}_PIA.pdf`);
-                        document.body.removeChild(container);
-                    }).catch(err => {
-                        console.error('PDF generation error:', err);
-                        document.body.removeChild(container);
-                        alert('Error generating PDF: ' + err.message);
+                    // Service Component header
+                    drawTableRow(['Service Component', 'Unit Price', '# Months', 'Qty', 'Annual Price'], true);
+                    // Professional Services
+                    drawTableRow(['Professional Services', '', 'N/A', 'N/A', formatCurrency(docCosts.totalNR + mtrProSvcQtyDoc * 3313.69)], false);
+                    // Recurring rows
+                    recurringRows.forEach(r => {
+                        drawTableRow([r.name, r.price, r.months, String(r.qty), formatCurrency(r.annual)], false);
                     });
-                });
+                    // International
+                    drawTableRow(['International Calling', '', '', '', ''], true);
+                    drawTableRow(['Will be added to direct charge monthly invoice with details.', '', 'See International', 'Rate Sheet', ''], false);
+                    // Handsets
+                    const handsetsLabel = platform === 'zoom' ? 'Zoom Handsets' : 'Teams Handsets';
+                    const handsetCols = [contentW * 0.42, contentW * 0.18, contentW * 0.10, contentW * 0.14, contentW * 0.16];
+                    drawTableRow([handsetsLabel, 'Unit Price (one time)', 'QTY', 'Price to Campus', 'One time price'], true, handsetCols);
+                    docHandsets.forEach(h => {
+                        drawTableRow([h.sku, formatCurrency(h.price), String(h.qty), '', formatCurrency(h.price * h.qty)], false, handsetCols);
+                    });
+                    // MTR / Room Devices
+                    const mtrLabel = platform === 'zoom' ? 'Zoom Room Devices' : 'Microsoft Teams Room Devices';
+                    drawTableRow([mtrLabel, 'Unit Price (one time)', 'QTY', 'Price to Campus', 'One time price'], true, handsetCols);
+                    docMtr.forEach(m => {
+                        drawTableRow([m.sku, formatCurrency(m.price), String(m.qty), '', formatCurrency(m.price * m.qty)], false, handsetCols);
+                    });
+                    // Project Totals
+                    const totalCols = [contentW * 0.42, contentW * 0.18, contentW * 0.14, contentW * 0.14, contentW * 0.12];
+                    drawTableRow(['Project Totals', 'Total Price (one time)', 'One Time to campus', 'Annual price', ''], true, totalCols);
+                    drawTableRow(['Totals', formatCurrency(amountFunded), formatCurrency(0), formatCurrency(docRecurringAnnual), ''], false, totalCols);
+                    curY += 4;
+                };
+
+                // Render all template items
+                docTemplate.forEach(item => renderItem(item));
+
+                // Add headers/footers and page numbers to all pages
+                const totalPages = pdf.internal.getNumberOfPages();
+                for (let i = 1; i <= totalPages; i++) {
+                    addHeaderFooter(i);
+                    pdf.setPage(i);
+                    pdf.setFontSize(8);
+                    pdf.setFont('helvetica', 'normal');
+                    pdf.setTextColor(0, 0, 0);
+                    const pageText = `Page ${i} of ${totalPages}`;
+                    const tw = pdf.getTextWidth(pageText);
+                    pdf.text(pageText, (pageW - tw) / 2, pageH - 22);
+                }
+
+                pdf.save(`${campusName}_${platform === "zoom" ? "Zoom" : "Teams"}_PIA.pdf`);
             };
 
             return (
